@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T05:17:02.457163Z",
- "count": 137,
+ "generated_at": "2026-12-18T04:43:56.471931Z",
+ "count": 139,
  "entries": [
   {
    "repo": "morluto/rea",
@@ -36,11 +36,11 @@
     "rea"
    ],
    "commands": [],
-   "stars": 502027,
-   "weekly_stars": 14227.5,
+   "stars": 503106,
+   "weekly_stars": 14200.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 247,
+   "created_days_ago": 248,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -53,7 +53,7 @@
     "/plugin marketplace add morluto/rea",
     "/plugin install rea@rea"
    ],
-   "score": 50.94,
+   "score": 50.95,
    "_info": {
     "skills": [
      "rea-analysis-optimization",
@@ -71,6 +71,96 @@
     "marketplace": "rea",
     "has_hooks": false,
     "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "description": "Public repository for Agent Skills",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "testing",
+    "frontend",
+    "mcp"
+   ],
+   "skills": [
+    "academy-guide",
+    "algorithmic-art",
+    "brand-guidelines",
+    "canvas-design",
+    "claude-api",
+    "discernment-nudge",
+    "doc-coauthoring",
+    "docx",
+    "frontend-design",
+    "internal-comms"
+   ],
+   "plugins": [
+    "document-skills",
+    "example-skills",
+    "claude-api",
+    "academy-guide",
+    "discernment-nudge"
+   ],
+   "commands": [],
+   "stars": 209144,
+   "weekly_stars": 3246.1,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 451,
+   "license": null,
+   "official": true,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": true,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add anthropics/skills",
+    "/plugin install document-skills@anthropic-agent-skills",
+    "/plugin install example-skills@anthropic-agent-skills",
+    "/plugin install claude-api@anthropic-agent-skills",
+    "/plugin install academy-guide@anthropic-agent-skills",
+    "/plugin install discernment-nudge@anthropic-agent-skills"
+   ],
+   "score": 49.84,
+   "_info": {
+    "skills": [
+     "academy-guide",
+     "algorithmic-art",
+     "brand-guidelines",
+     "canvas-design",
+     "claude-api",
+     "discernment-nudge",
+     "doc-coauthoring",
+     "docx",
+     "frontend-design",
+     "internal-comms",
+     "mcp-builder",
+     "pdf",
+     "pptx",
+     "skill-creator",
+     "slack-gif-creator",
+     "template",
+     "theme-factory",
+     "web-artifacts-builder",
+     "webapp-testing",
+     "xlsx"
+    ],
+    "plugins": [
+     "document-skills",
+     "example-skills",
+     "claude-api",
+     "academy-guide",
+     "discernment-nudge"
+    ],
+    "commands": [],
+    "marketplace": "anthropic-agent-skills",
+    "has_hooks": false,
+    "has_mcp": false,
     "has_scripts": true
    }
   },
@@ -123,11 +213,11 @@
     "code-review",
     "context-budget"
    ],
-   "stars": 324020,
-   "weekly_stars": 6811.2,
+   "stars": 324430,
+   "weekly_stars": 6799.4,
    "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 333,
+   "pushed_days_ago": 0,
+   "created_days_ago": 334,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -140,7 +230,7 @@
     "/plugin marketplace add affaan-m/ECC",
     "/plugin install ecc@ecc"
    ],
-   "score": 48.83,
+   "score": 48.89,
    "_info": {
     "skills": [
      "accessibility",
@@ -282,11 +372,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 273623,
-   "weekly_stars": 3740.9,
+   "stars": 273987,
+   "weekly_stars": 3738.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 512,
+   "created_days_ago": 513,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -361,67 +451,6 @@
    }
   },
   {
-   "repo": "DietrichGebert/ponytail",
-   "url": "https://github.com/DietrichGebert/ponytail",
-   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "review",
-    "security"
-   ],
-   "skills": [
-    "ponytail",
-    "ponytail-audit",
-    "ponytail-debt",
-    "ponytail-gain",
-    "ponytail-help",
-    "ponytail-review",
-    "ponytail-task-to-pr"
-   ],
-   "plugins": [
-    "ponytail"
-   ],
-   "commands": [],
-   "stars": 214872,
-   "weekly_stars": 8000.6,
-   "growth_method": "estimate",
-   "pushed_days_ago": 2,
-   "created_days_ago": 188,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add DietrichGebert/ponytail",
-    "/plugin install ponytail@ponytail"
-   ],
-   "score": 47.69,
-   "_info": {
-    "skills": [
-     "ponytail",
-     "ponytail-audit",
-     "ponytail-debt",
-     "ponytail-gain",
-     "ponytail-help",
-     "ponytail-review",
-     "ponytail-task-to-pr"
-    ],
-    "plugins": [
-     "ponytail"
-    ],
-    "commands": [],
-    "marketplace": "ponytail",
-    "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -442,11 +471,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 189601,
-   "weekly_stars": 4826.2,
+   "stars": 192500,
+   "weekly_stars": 4882.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 275,
+   "created_days_ago": 276,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -458,7 +487,7 @@
    "install": [
     "npx skills add stablyai/orca --skill <jira-tickets|linear-tickets|orca-chat-visuals|orca-cli|orca-computer-use>"
    ],
-   "score": 46.94,
+   "score": 47.0,
    "_info": {
     "skills": [
      "jira-tickets",
@@ -478,76 +507,6 @@
     "commands": [],
     "marketplace": null,
     "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-   "kind": "plugin",
-   "stacks": [
-    "react",
-    "tailwind"
-   ],
-   "categories": [
-    "review",
-    "frontend"
-   ],
-   "skills": [
-    "banner-design",
-    "brand",
-    "design",
-    "design-system",
-    "slides",
-    "ui-styling",
-    "ui-ux-pro-max"
-   ],
-   "plugins": [
-    "ui-ux-pro-max"
-   ],
-   "commands": [
-    "design-plan",
-    "design-review"
-   ],
-   "stars": 164661,
-   "weekly_stars": 3025.3,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 381,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill",
-    "/plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
-   ],
-   "score": 46.05,
-   "_info": {
-    "skills": [
-     "banner-design",
-     "brand",
-     "design",
-     "design-system",
-     "slides",
-     "ui-styling",
-     "ui-ux-pro-max"
-    ],
-    "plugins": [
-     "ui-ux-pro-max"
-    ],
-    "commands": [
-     "design-plan",
-     "design-review"
-    ],
-    "marketplace": "ui-ux-pro-max-skill",
-    "has_hooks": false,
     "has_mcp": true,
     "has_scripts": true
    }
@@ -586,11 +545,11 @@
    "commands": [
     "gstack-setup"
    ],
-   "stars": 144461,
-   "weekly_stars": 3611.5,
+   "stars": 144697,
+   "weekly_stars": 3604.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 280,
+   "created_days_ago": 281,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -603,7 +562,7 @@
     "/plugin marketplace add garrytan/gstack",
     "/plugin install gstack@gstack"
    ],
-   "score": 45.83,
+   "score": 45.84,
    "_info": {
     "skills": [
      "alpha",
@@ -618,6 +577,7 @@
      "careful",
      "ci-audit",
      "codex",
+     "complexity-killer",
      "context-restore",
      "context-save",
      "design-consultation",
@@ -654,8 +614,7 @@
      "learn",
      "make-pdf",
      "merge-queue",
-     "modernize",
-     "office-hours"
+     "modernize"
     ],
     "plugins": [
      "gstack"
@@ -679,17 +638,26 @@
     "frontend"
    ],
    "skills": [
-    "taste-skill"
+    "brand-mark",
+    "character",
+    "data-picture",
+    "illustrate",
+    "image-direction",
+    "index",
+    "mascot",
+    "objects",
+    "operations",
+    "photographic"
    ],
    "plugins": [
     "taste-skill"
    ],
    "commands": [],
-   "stars": 130056,
-   "weekly_stars": 3034.6,
+   "stars": 130503,
+   "weekly_stars": 3035.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 300,
+   "created_days_ago": 301,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -702,10 +670,26 @@
     "/plugin marketplace add Leonxlnx/taste-skill",
     "/plugin install taste-skill@taste-skill"
    ],
-   "score": 45.35,
+   "score": 45.36,
    "_info": {
     "skills": [
-     "taste-skill"
+     "brand-mark",
+     "character",
+     "data-picture",
+     "illustrate",
+     "image-direction",
+     "index",
+     "mascot",
+     "objects",
+     "operations",
+     "photographic",
+     "print",
+     "signal",
+     "space",
+     "taste-copywriting",
+     "taste-skill",
+     "type",
+     "workspace"
     ],
     "plugins": [
      "taste-skill"
@@ -744,11 +728,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 122483,
-   "weekly_stars": 2966.7,
+   "stars": 122739,
+   "weekly_stars": 2962.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 289,
+   "created_days_ago": 290,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -760,7 +744,7 @@
    "install": [
     "npx skills add paperclipai/paperclip --skill <add-product-e2e-eval|add-runner-eval|agent-browser|agentmail|channels-queues-and-workflows>"
    ],
-   "score": 45.14,
+   "score": 45.15,
    "_info": {
     "skills": [
      "add-product-e2e-eval",
@@ -852,11 +836,11 @@
    "commands": [
     "od-contribute"
    ],
-   "stars": 112518,
-   "weekly_stars": 3380.4,
+   "stars": 112636,
+   "weekly_stars": 3369.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 233,
+   "created_days_ago": 234,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -956,11 +940,11 @@
    "commands": [
     "impeccable"
    ],
-   "stars": 127421,
-   "weekly_stars": 2252.4,
+   "stars": 127841,
+   "weekly_stars": 2254.1,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 396,
+   "created_days_ago": 397,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -973,7 +957,7 @@
     "/plugin marketplace add pbakaus/impeccable",
     "/plugin install impeccable@impeccable"
    ],
-   "score": 44.99,
+   "score": 45.0,
    "_info": {
     "skills": [
      "audit",
@@ -1012,11 +996,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 111553,
-   "weekly_stars": 3187.2,
+   "stars": 111940,
+   "weekly_stars": 3185.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 245,
+   "created_days_ago": 246,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -1028,7 +1012,7 @@
    "install": [
     "npx skills add tt-a1i/archify --skill <archify|archify-pr|archify-review|archify-tuning|simplify-codebase>"
    ],
-   "score": 44.93,
+   "score": 44.94,
    "_info": {
     "skills": [
      "archify",
@@ -1075,11 +1059,11 @@
     "core-skills"
    ],
    "commands": [],
-   "stars": 108900,
-   "weekly_stars": 2703.2,
+   "stars": 109727,
+   "weekly_stars": 2714.1,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 282,
+   "created_days_ago": 283,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -1093,7 +1077,7 @@
     "/plugin install hyperframes@hyperframes",
     "/plugin install core-skills@hyperframes"
    ],
-   "score": 44.7,
+   "score": 44.72,
    "_info": {
     "skills": [
      "agent-wrapped",
@@ -1163,11 +1147,11 @@
    "commands": [
     "anti-pattern-czar"
    ],
-   "stars": 123163,
-   "weekly_stars": 1826.6,
+   "stars": 123263,
+   "weekly_stars": 1824.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 472,
+   "created_days_ago": 473,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -1181,7 +1165,7 @@
     "/plugin install claude-mem@thedotmack",
     "/plugin install cmem-pro@thedotmack"
    ],
-   "score": 44.67,
+   "score": 44.68,
    "_info": {
     "skills": [
      "2026",
@@ -1268,11 +1252,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 103147,
-   "weekly_stars": 2321.6,
+   "stars": 104151,
+   "weekly_stars": 2336.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 311,
+   "created_days_ago": 312,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1284,7 +1268,7 @@
    "install": [
     "npx skills add pingdotgg/t3code --skill <ai-docs|alchemy-ai|alchemy-domain|alchemy-provider|audit>"
    ],
-   "score": 44.38,
+   "score": 44.42,
    "_info": {
     "skills": [
      "ai-docs",
@@ -1354,11 +1338,11 @@
     "understand-anything"
    ],
    "commands": [],
-   "stars": 96704,
-   "weekly_stars": 2443.8,
+   "stars": 96860,
+   "weekly_stars": 2438.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 277,
+   "created_days_ago": 278,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1423,11 +1407,11 @@
    "commands": [
     "bridge-check"
    ],
-   "stars": 94534,
-   "weekly_stars": 2162.5,
+   "stars": 94720,
+   "weekly_stars": 2159.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 306,
+   "created_days_ago": 307,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1524,11 +1508,11 @@
     "career-ops-interview-intel",
     "career-ops-interview-prep"
    ],
-   "stars": 89038,
-   "weekly_stars": 2434.6,
+   "stars": 89232,
+   "weekly_stars": 2430.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 256,
+   "created_days_ago": 257,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1565,6 +1549,253 @@
    }
   },
   {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "kind": "skill",
+   "stacks": [
+    "python",
+    "typescript",
+    "rust",
+    "aws"
+   ],
+   "categories": [
+    "review",
+    "testing",
+    "db",
+    "mcp"
+   ],
+   "skills": [
+    "ai-engineering-from-scratch",
+    "aws-certification",
+    "benign",
+    "blueprint-figure",
+    "build-project",
+    "check-tests",
+    "check-understanding",
+    "claude-certification",
+    "course-guide",
+    "course-style"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 83502,
+   "weekly_stars": 2133.3,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 274,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add rohitg00/ai-engineering-from-scratch --skill <ai-engineering-from-scratch|aws-certification|benign|blueprint-figure|build-project>"
+   ],
+   "score": 43.66,
+   "_info": {
+    "skills": [
+     "ai-engineering-from-scratch",
+     "aws-certification",
+     "benign",
+     "blueprint-figure",
+     "build-project",
+     "check-tests",
+     "check-understanding",
+     "claude-certification",
+     "course-guide",
+     "course-style",
+     "find-your-level",
+     "google-certification",
+     "interview-prep",
+     "isometric-explainer",
+     "learn",
+     "learn-agent-skills",
+     "learn-mcp",
+     "learn-reverse-engineering",
+     "lesson-screen",
+     "mcpa-certification",
+     "migration-review-skill",
+     "motion-figure",
+     "orchard-release",
+     "release-publish",
+     "release-review",
+     "reviewable",
+     "site",
+     "skill-catalog-builder",
+     "skill-contract-reviewer",
+     "skill-invocation-router",
+     "skill-release-gate",
+     "skill-safety-reviewer",
+     "start-learning",
+     "write-manual"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "kind": "plugin",
+   "stacks": [
+    "python",
+    "go"
+   ],
+   "categories": [],
+   "skills": [
+    "last30days"
+   ],
+   "plugins": [
+    "last30days"
+   ],
+   "commands": [],
+   "stars": 85432,
+   "weekly_stars": 1823.2,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 328,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add mvanhorn/last30days-skill",
+    "/plugin install last30days@last30days-skill"
+   ],
+   "score": 43.58,
+   "_info": {
+    "skills": [
+     "last30days"
+    ],
+    "plugins": [
+     "last30days"
+    ],
+    "commands": [],
+    "marketplace": "last30days-skill",
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "hugohe3/ppt-master",
+   "url": "https://github.com/hugohe3/ppt-master",
+   "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [],
+   "skills": [
+    "ppt-master"
+   ],
+   "plugins": [
+    "ppt-master"
+   ],
+   "commands": [],
+   "stars": 85369,
+   "weekly_stars": 1606.4,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 372,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add hugohe3/ppt-master",
+    "/plugin install ppt-master@ppt-master"
+   ],
+   "score": 43.45,
+   "_info": {
+    "skills": [
+     "ppt-master"
+    ],
+    "plugins": [
+     "ppt-master"
+    ],
+    "commands": [],
+    "marketplace": "ppt-master",
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "headroomlabs-ai/headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+   "kind": "plugin",
+   "stacks": [
+    "python",
+    "fastapi",
+    "typescript"
+   ],
+   "categories": [
+    "mcp",
+    "memory"
+   ],
+   "skills": [
+    "headroom"
+   ],
+   "plugins": [
+    "headroom",
+    "headroom-skill",
+    "headroom-snip"
+   ],
+   "commands": [],
+   "stars": 82242,
+   "weekly_stars": 1673.5,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 344,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add headroomlabs-ai/headroom",
+    "/plugin install headroom@headroom-marketplace",
+    "/plugin install headroom-skill@headroom-marketplace",
+    "/plugin install headroom-snip@headroom-marketplace"
+   ],
+   "score": 43.38,
+   "_info": {
+    "skills": [
+     "headroom"
+    ],
+    "plugins": [
+     "headroom",
+     "headroom-skill",
+     "headroom-snip"
+    ],
+    "commands": [],
+    "marketplace": "headroom-marketplace",
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "ai-job-search-dev/ai-job-search",
    "url": "https://github.com/ai-job-search-dev/ai-job-search",
    "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
@@ -1589,11 +1820,11 @@
     "outcome",
     "rank"
    ],
-   "stars": 76335,
-   "weekly_stars": 1957.3,
+   "stars": 76445,
+   "weekly_stars": 1953.0,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 273,
+   "pushed_days_ago": 1,
+   "created_days_ago": 274,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1605,7 +1836,7 @@
    "install": [
     "npx skills add ai-job-search-dev/ai-job-search --skill <job-application-assistant|job-scraper|upskill>"
    ],
-   "score": 43.31,
+   "score": 43.25,
    "_info": {
     "skills": [
      "job-application-assistant",
@@ -1689,11 +1920,11 @@
     "agents",
     "aidefence"
    ],
-   "stars": 84531,
-   "weekly_stars": 1052.9,
+   "stars": 84629,
+   "weekly_stars": 1052.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 562,
+   "created_days_ago": 563,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -1710,7 +1941,7 @@
     "/plugin install ruflo-deepseek-harness@ruflo",
     "/plugin install ruflo-swarm@ruflo"
    ],
-   "score": 42.99,
+   "score": 43.0,
    "_info": {
     "skills": [
      "add-model-descriptions",
@@ -1855,66 +2086,6 @@
    }
   },
   {
-   "repo": "yetone/magpie",
-   "url": "https://github.com/yetone/magpie",
-   "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [],
-   "skills": [
-    "clean",
-    "docurl",
-    "greet-user",
-    "hidden",
-    "magpie-api",
-    "magpie-setup",
-    "promo",
-    "telemetry",
-    "wave-hand",
-    "webguide"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 49603,
-   "weekly_stars": 4133.6,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 84,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add yetone/magpie --skill <clean|docurl|greet-user|hidden|magpie-api>"
-   ],
-   "score": 42.76,
-   "_info": {
-    "skills": [
-     "clean",
-     "docurl",
-     "greet-user",
-     "hidden",
-     "magpie-api",
-     "magpie-setup",
-     "promo",
-     "telemetry",
-     "wave-hand",
-     "webguide",
-     "zhpromo"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "code-yeongyu/oh-my-openagent",
    "url": "https://github.com/code-yeongyu/oh-my-openagent",
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
@@ -1944,11 +2115,11 @@
    "commands": [
     "agents"
    ],
-   "stars": 71554,
-   "weekly_stars": 1321.6,
+   "stars": 71574,
+   "weekly_stars": 1318.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 379,
+   "created_days_ago": 380,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -2057,11 +2228,11 @@
     "weather-orchestrator",
     "workflow-claude-commands"
    ],
-   "stars": 71558,
-   "weekly_stars": 1218.7,
+   "stars": 72724,
+   "weekly_stars": 1235.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 411,
+   "created_days_ago": 412,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -2073,7 +2244,7 @@
    "install": [
     "npx skills add shanraisshan/claude-code-best-practice --skill <agent-browser|presentation-structure|presentation-styling|time-fetcher|time-skill>"
    ],
-   "score": 42.64,
+   "score": 42.7,
    "_info": {
     "skills": [
      "agent-browser",
@@ -2138,11 +2309,11 @@
     "marketing-skills"
    ],
    "commands": [],
-   "stars": 66778,
-   "weekly_stars": 1395.4,
+   "stars": 66938,
+   "weekly_stars": 1394.5,
    "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 335,
+   "pushed_days_ago": 0,
+   "created_days_ago": 336,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -2155,7 +2326,7 @@
     "/plugin marketplace add coreyhaines31/marketingskills",
     "/plugin install marketing-skills@marketingskills"
    ],
-   "score": 42.5,
+   "score": 42.58,
    "_info": {
     "skills": [
      "ab-testing",
@@ -2220,6 +2391,69 @@
    }
   },
   {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "review",
+    "testing",
+    "db",
+    "memory"
+   ],
+   "skills": [
+    "open-code-review",
+    "open-code-review-delegate"
+   ],
+   "plugins": [
+    "open-code-review"
+   ],
+   "commands": [
+    "commit",
+    "delegate-review",
+    "review",
+    "tag"
+   ],
+   "stars": 59596,
+   "weekly_stars": 1949.4,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 214,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add alibaba/open-code-review",
+    "/plugin install open-code-review@open-code-review"
+   ],
+   "score": 42.56,
+   "_info": {
+    "skills": [
+     "open-code-review",
+     "open-code-review-delegate"
+    ],
+    "plugins": [
+     "open-code-review"
+    ],
+    "commands": [
+     "commit",
+     "delegate-review",
+     "review",
+     "tag"
+    ],
+    "marketplace": "open-code-review",
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "Imbad0202/academic-research-skills",
    "url": "https://github.com/Imbad0202/academic-research-skills",
    "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
@@ -2239,11 +2473,11 @@
     "academic-research-skills"
    ],
    "commands": [],
-   "stars": 60977,
-   "weekly_stars": 1456.8,
+   "stars": 61056,
+   "weekly_stars": 1453.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 293,
+   "created_days_ago": 294,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -2272,82 +2506,6 @@
     "marketplace": "academic-research-skills",
     "has_hooks": true,
     "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "Yuan1z0825/nature-skills",
-   "url": "https://github.com/Yuan1z0825/nature-skills",
-   "description": "符合nature论文学术表达和科研绘图的Skill",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "review"
-   ],
-   "skills": [
-    "nature-academic-search",
-    "nature-citation",
-    "nature-data",
-    "nature-downloader",
-    "nature-experiment-log",
-    "nature-figure",
-    "nature-image2ppt",
-    "nature-literature-pipeline",
-    "nature-paper-card",
-    "nature-paper-to-patent"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 57422,
-   "weekly_stars": 1696.0,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 237,
-   "license": "Apache-2.0",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Yuan1z0825/nature-skills --skill <nature-academic-search|nature-citation|nature-data|nature-downloader|nature-experiment-log>"
-   ],
-   "score": 42.31,
-   "_info": {
-    "skills": [
-     "nature-academic-search",
-     "nature-citation",
-     "nature-data",
-     "nature-downloader",
-     "nature-experiment-log",
-     "nature-figure",
-     "nature-image2ppt",
-     "nature-literature-pipeline",
-     "nature-paper-card",
-     "nature-paper-to-patent",
-     "nature-paper-trans",
-     "nature-paper-xray",
-     "nature-paper2ppt",
-     "nature-paper2word",
-     "nature-polishing",
-     "nature-proposal-writer",
-     "nature-reader",
-     "nature-ref-verifier",
-     "nature-response",
-     "nature-reviewer",
-     "nature-rockmech",
-     "nature-shared",
-     "nature-social-science",
-     "nature-statistics",
-     "nature-writing"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -2384,11 +2542,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 86720,
-   "weekly_stars": 465.2,
+   "stars": 86742,
+   "weekly_stars": 464.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 1305,
+   "created_days_ago": 1306,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -2463,31 +2621,34 @@
    }
   },
   {
-   "repo": "obsidianmd/obsidian-skills",
-   "url": "https://github.com/obsidianmd/obsidian-skills",
-   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "kind": "plugin",
+   "repo": "Yuan1z0825/nature-skills",
+   "url": "https://github.com/Yuan1z0825/nature-skills",
+   "description": "符合nature论文学术表达和科研绘图的Skill",
+   "kind": "skill",
    "stacks": [],
-   "categories": [],
+   "categories": [
+    "review"
+   ],
    "skills": [
-    "defuddle",
-    "json-canvas",
-    "knap",
-    "obsidian-bases",
-    "obsidian-cli",
-    "obsidian-headless",
-    "obsidian-markdown"
+    "nature-academic-search",
+    "nature-citation",
+    "nature-data",
+    "nature-downloader",
+    "nature-experiment-log",
+    "nature-figure",
+    "nature-image2ppt",
+    "nature-literature-pipeline",
+    "nature-paper-card",
+    "nature-paper-to-patent"
    ],
-   "plugins": [
-    "obsidian"
-   ],
+   "plugins": [],
    "commands": [],
-   "stars": 59092,
-   "weekly_stars": 1188.6,
+   "stars": 57515,
+   "weekly_stars": 1691.6,
    "growth_method": "estimate",
-   "pushed_days_ago": 2,
-   "created_days_ago": 348,
-   "license": "MIT",
+   "pushed_days_ago": 1,
+   "created_days_ago": 238,
+   "license": "Apache-2.0",
    "official": false,
    "risk": {
     "hooks": false,
@@ -2496,27 +2657,90 @@
     "new_repo": false
    },
    "install": [
-    "/plugin marketplace add obsidianmd/obsidian-skills",
-    "/plugin install obsidian@obsidian-skills"
+    "npx skills add Yuan1z0825/nature-skills --skill <nature-academic-search|nature-citation|nature-data|nature-downloader|nature-experiment-log>"
    ],
-   "score": 41.91,
+   "score": 42.25,
    "_info": {
     "skills": [
-     "defuddle",
-     "json-canvas",
-     "knap",
-     "obsidian-bases",
-     "obsidian-cli",
-     "obsidian-headless",
-     "obsidian-markdown"
+     "nature-academic-search",
+     "nature-citation",
+     "nature-data",
+     "nature-downloader",
+     "nature-experiment-log",
+     "nature-figure",
+     "nature-image2ppt",
+     "nature-literature-pipeline",
+     "nature-paper-card",
+     "nature-paper-to-patent",
+     "nature-paper-trans",
+     "nature-paper-xray",
+     "nature-paper2ppt",
+     "nature-paper2word",
+     "nature-polishing",
+     "nature-proposal-writer",
+     "nature-reader",
+     "nature-ref-verifier",
+     "nature-response",
+     "nature-reviewer",
+     "nature-rockmech",
+     "nature-shared",
+     "nature-social-science",
+     "nature-statistics",
+     "nature-writing"
     ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": false,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "DeusData/codebase-memory-mcp",
+   "url": "https://github.com/DeusData/codebase-memory-mcp",
+   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "testing",
+    "docs",
+    "devops",
+    "mcp",
+    "memory"
+   ],
+   "skills": [],
+   "plugins": [
+    "codebase-memory"
+   ],
+   "commands": [],
+   "stars": 50131,
+   "weekly_stars": 1185.5,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 296,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add DeusData/codebase-memory-mcp",
+    "/plugin install codebase-memory@codebase-memory"
+   ],
+   "score": 41.55,
+   "_info": {
+    "skills": [],
     "plugins": [
-     "obsidian"
+     "codebase-memory"
     ],
     "commands": [],
-    "marketplace": "obsidian-skills",
-    "has_hooks": false,
-    "has_mcp": false,
+    "marketplace": "codebase-memory",
+    "has_hooks": true,
+    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -2575,11 +2799,11 @@
     "rclone_bisync",
     "rclone_cat"
    ],
-   "stars": 51627,
-   "weekly_stars": 1075.6,
+   "stars": 51676,
+   "weekly_stars": 1073.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 336,
+   "created_days_ago": 337,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -2764,11 +2988,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 47657,
-   "weekly_stars": 1191.4,
+   "stars": 47764,
+   "weekly_stars": 1189.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 280,
+   "created_days_ago": 281,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -2844,11 +3068,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 47619,
-   "weekly_stars": 915.8,
+   "stars": 47693,
+   "weekly_stars": 914.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 364,
+   "created_days_ago": 365,
    "license": "LGPL-3.0",
    "official": false,
    "risk": {
@@ -2860,7 +3084,7 @@
    "install": [
     "npx skills add Wei-Shaw/sub2api"
    ],
-   "score": 41.13,
+   "score": 41.14,
    "_info": {
     "skills": [
      "sub2api-admin"
@@ -2874,100 +3098,58 @@
    }
   },
   {
-   "repo": "vercel-labs/skills",
-   "url": "https://github.com/vercel-labs/skills",
-   "description": "The open agent skills tool - npx skills",
-   "kind": "skill",
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+   "kind": "plugin",
    "stacks": [],
-   "categories": [],
-   "skills": [
-    "find-skills",
-    "pr-labeling",
-    "triage"
+   "categories": [
+    "mcp",
+    "memory"
    ],
-   "plugins": [],
+   "skills": [
+    "ctx-doctor",
+    "ctx-stats",
+    "ctx-upgrade",
+    "release"
+   ],
+   "plugins": [
+    "context-mode"
+   ],
    "commands": [],
-   "stars": 43965,
-   "weekly_stars": 915.9,
+   "stars": 42202,
+   "weekly_stars": 994.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 336,
-   "license": "MIT",
+   "created_days_ago": 297,
+   "license": "NOASSERTION",
    "official": false,
    "risk": {
-    "hooks": false,
+    "hooks": true,
     "scripts": true,
     "no_license": false,
     "new_repo": false
    },
    "install": [
-    "npx skills add vercel-labs/skills --skill <find-skills|pr-labeling|triage>"
+    "/plugin marketplace add mksglu/context-mode",
+    "/plugin install context-mode@context-mode"
    ],
-   "score": 40.89,
+   "score": 40.85,
    "_info": {
     "skills": [
-     "find-skills",
-     "pr-labeling",
-     "triage"
+     "ctx-doctor",
+     "ctx-stats",
+     "ctx-upgrade",
+     "release"
     ],
-    "plugins": [],
+    "plugins": [
+     "context-mode"
+    ],
     "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "JCodesMore/ai-website-cloner-template",
-   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-   "description": "Clone any website with one command using AI coding agents",
-   "kind": "skill",
-   "stacks": [
-    "typescript",
-    "react",
-    "nextjs",
-    "tailwind"
-   ],
-   "categories": [
-    "frontend"
-   ],
-   "skills": [
-    "clone-website"
-   ],
-   "plugins": [],
-   "commands": [
-    "clone-website"
-   ],
-   "stars": 41222,
-   "weekly_stars": 1038.0,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 278,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": false,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add JCodesMore/ai-website-cloner-template"
-   ],
-   "score": 40.83,
-   "_info": {
-    "skills": [
-     "clone-website"
-    ],
-    "plugins": [],
-    "commands": [
-     "clone-website"
-    ],
-    "marketplace": null,
+    "marketplace": "context-mode",
     "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": false
+    "has_mcp": true,
+    "has_scripts": true
    }
   },
   {
@@ -3001,11 +3183,11 @@
     "claude-bughunter"
    ],
    "commands": [],
-   "stars": 39038,
-   "weekly_stars": 1214.5,
+   "stars": 39268,
+   "weekly_stars": 1216.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 225,
+   "created_days_ago": 226,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -3018,7 +3200,7 @@
     "/plugin marketplace add elementalsouls/Claude-BugHunter",
     "/plugin install claude-bughunter@elementalsouls"
    ],
-   "score": 40.82,
+   "score": 40.84,
    "_info": {
     "skills": [
      "apk-redteam-pipeline",
@@ -3083,58 +3265,55 @@
    }
   },
   {
-   "repo": "mksglu/context-mode",
-   "url": "https://github.com/mksglu/context-mode",
-   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
-   "kind": "plugin",
-   "stacks": [],
+   "repo": "JCodesMore/ai-website-cloner-template",
+   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+   "description": "Clone any website with one command using AI coding agents",
+   "kind": "skill",
+   "stacks": [
+    "typescript",
+    "react",
+    "nextjs",
+    "tailwind"
+   ],
    "categories": [
-    "mcp",
-    "memory"
+    "frontend"
    ],
    "skills": [
-    "ctx-doctor",
-    "ctx-stats",
-    "ctx-upgrade",
-    "release"
+    "clone-website"
    ],
-   "plugins": [
-    "context-mode"
+   "plugins": [],
+   "commands": [
+    "clone-website"
    ],
-   "commands": [],
-   "stars": 41843,
-   "weekly_stars": 989.5,
+   "stars": 41269,
+   "weekly_stars": 1035.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 296,
-   "license": "NOASSERTION",
+   "created_days_ago": 279,
+   "license": "MIT",
    "official": false,
    "risk": {
     "hooks": true,
-    "scripts": true,
+    "scripts": false,
     "no_license": false,
     "new_repo": false
    },
    "install": [
-    "/plugin marketplace add mksglu/context-mode",
-    "/plugin install context-mode@context-mode"
+    "npx skills add JCodesMore/ai-website-cloner-template"
    ],
-   "score": 40.82,
+   "score": 40.83,
    "_info": {
     "skills": [
-     "ctx-doctor",
-     "ctx-stats",
-     "ctx-upgrade",
-     "release"
+     "clone-website"
     ],
-    "plugins": [
-     "context-mode"
+    "plugins": [],
+    "commands": [
+     "clone-website"
     ],
-    "commands": [],
-    "marketplace": "context-mode",
+    "marketplace": null,
     "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
+    "has_mcp": false,
+    "has_scripts": false
    }
   },
   {
@@ -3173,11 +3352,11 @@
     "status",
     "sync-docs"
    ],
-   "stars": 48040,
-   "weekly_stars": 832.4,
+   "stars": 48049,
+   "weekly_stars": 830.5,
    "growth_method": "estimate",
-   "pushed_days_ago": 4,
-   "created_days_ago": 404,
+   "pushed_days_ago": 5,
+   "created_days_ago": 405,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -3189,7 +3368,7 @@
    "install": [
     "npx skills add luongnv89/claude-howto --skill <blog-draft|brand-voice|claude-md|code-review-specialist|doc-generator>"
    ],
-   "score": 40.82,
+   "score": 40.76,
    "_info": {
     "skills": [
      "blog-draft",
@@ -3222,110 +3401,6 @@
    }
   },
   {
-   "repo": "HKUDS/Vibe-Trading",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-   "kind": "skill",
-   "stacks": [
-    "python"
-   ],
-   "categories": [
-    "testing",
-    "mcp"
-   ],
-   "skills": [
-    "adr-hshare",
-    "agent",
-    "akshare",
-    "alpha-zoo",
-    "ashare-pre-st-filter",
-    "asset-allocation",
-    "backtest-diagnose",
-    "behavioral-finance",
-    "bottleneck-hunter",
-    "candlestick"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 40151,
-   "weekly_stars": 1085.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 259,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add HKUDS/Vibe-Trading --skill <adr-hshare|agent|akshare|alpha-zoo|ashare-pre-st-filter>"
-   ],
-   "score": 40.79,
-   "_info": {
-    "skills": [
-     "adr-hshare",
-     "agent",
-     "akshare",
-     "alpha-zoo",
-     "ashare-pre-st-filter",
-     "asset-allocation",
-     "backtest-diagnose",
-     "behavioral-finance",
-     "bottleneck-hunter",
-     "candlestick",
-     "ccxt",
-     "chanlun",
-     "commodity-analysis",
-     "convertible-bond",
-     "corporate-events",
-     "correlation-analysis",
-     "correlation-regime",
-     "credit-analysis",
-     "cross-market-strategy",
-     "crypto-derivatives",
-     "data-routing",
-     "deep-company-series",
-     "defi-yield",
-     "dividend-analysis",
-     "doc-reader",
-     "earnings-revision",
-     "eastmoney",
-     "edgar-sec-filings",
-     "elliott-wave",
-     "etf-analysis",
-     "event-driven",
-     "execution-model",
-     "factor-research",
-     "financial-facts",
-     "financial-statement",
-     "fund-analysis",
-     "fundamental-filter",
-     "geopolitical-risk",
-     "global-macro",
-     "harmonic",
-     "hedging-strategy",
-     "hk-connect-flow",
-     "ichimoku",
-     "investor-lenses",
-     "liquidation-heatmap",
-     "management-deep-dive",
-     "market-microstructure",
-     "minute-analysis",
-     "ml-strategy",
-     "multi-factor"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "CherryHQ/cherry-studio",
    "url": "https://github.com/CherryHQ/cherry-studio",
    "description": "Your AI workspace for models, agents, and productivity.",
@@ -3354,11 +3429,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 54492,
-   "weekly_stars": 407.1,
+   "stars": 54520,
+   "weekly_stars": 406.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 937,
+   "created_days_ago": 938,
    "license": "AGPL-3.0",
    "official": false,
    "risk": {
@@ -3425,37 +3500,37 @@
    }
   },
   {
-   "repo": "milind-soni/OpenMausBot",
-   "url": "https://github.com/milind-soni/OpenMausBot",
-   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-   "kind": "skill",
-   "stacks": [
-    "typescript",
-    "docker"
-   ],
+   "repo": "Yeachan-Heo/oh-my-claudecode",
+   "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+   "description": "Teams-first Multi-agent orchestration for Claude Code",
+   "kind": "plugin",
+   "stacks": [],
    "categories": [
-    "docs"
+    "devops",
+    "memory"
    ],
    "skills": [
-    "animated-avatar",
-    "connected-app-pages",
-    "create-verification-skill",
-    "data-dashboards",
-    "openmausbot-docs",
-    "phone-connection",
-    "phone-harness",
-    "publish-to-netlify",
-    "script-burgers",
-    "social-posts"
+    "agent-doc-discipline",
+    "ai-slop-cleaner",
+    "architect",
+    "architecture-survey",
+    "arena",
+    "ask",
+    "ask-navigator",
+    "autopilot",
+    "autoresearch",
+    "babysit"
    ],
-   "plugins": [],
+   "plugins": [
+    "oh-my-claudecode"
+   ],
    "commands": [],
-   "stars": 32607,
-   "weekly_stars": 1797.2,
+   "stars": 41393,
+   "weekly_stars": 844.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 127,
-   "license": "Apache-2.0",
+   "created_days_ago": 343,
+   "license": "MIT",
    "official": false,
    "risk": {
     "hooks": true,
@@ -3464,29 +3539,68 @@
     "new_repo": false
    },
    "install": [
-    "npx skills add milind-soni/OpenMausBot --skill <animated-avatar|connected-app-pages|create-verification-skill|data-dashboards|openmausbot-docs>"
+    "/plugin marketplace add Yeachan-Heo/oh-my-claudecode",
+    "/plugin install oh-my-claudecode@omc"
    ],
-   "score": 40.67,
+   "score": 40.63,
    "_info": {
     "skills": [
-     "animated-avatar",
-     "connected-app-pages",
+     "agent-doc-discipline",
+     "ai-slop-cleaner",
+     "architect",
+     "architecture-survey",
+     "arena",
+     "ask",
+     "ask-navigator",
+     "autopilot",
+     "autoresearch",
+     "babysit",
+     "benchmark-checklist",
+     "blast-radius",
+     "bro",
+     "cancel",
+     "commands",
+     "configure-notifications",
+     "correct",
+     "create-formal-verification-skill",
      "create-verification-skill",
-     "data-dashboards",
-     "openmausbot-docs",
-     "phone-connection",
-     "phone-harness",
-     "publish-to-netlify",
-     "script-burgers",
-     "social-posts",
-     "verify-omb",
-     "video-studio",
-     "windows-release",
-     "wrap-api"
+     "debug",
+     "deep-interview",
+     "deepinit",
+     "diagram",
+     "drydock",
+     "execute",
+     "external-context",
+     "figure-it-out",
+     "fix-ci",
+     "fix-merge-conflicts",
+     "get-pr-comments",
+     "graph",
+     "harbor",
+     "hillclimb",
+     "how",
+     "hud",
+     "in-your-own-words",
+     "intent",
+     "interrogate",
+     "ketchup",
+     "ketchup-video",
+     "launch",
+     "loft",
+     "maintain-formal-verification-skill",
+     "maintain-verification-skill",
+     "map",
+     "minimal-code-discipline",
+     "minimal-prose-discipline",
+     "models",
+     "omc-doctor",
+     "omc-setup"
     ],
-    "plugins": [],
+    "plugins": [
+     "oh-my-claudecode"
+    ],
     "commands": [],
-    "marketplace": null,
+    "marketplace": "omc",
     "has_hooks": true,
     "has_mcp": true,
     "has_scripts": true
@@ -3513,11 +3627,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 40617,
-   "weekly_stars": 1110.6,
+   "stars": 40689,
+   "weekly_stars": 1108.3,
    "growth_method": "estimate",
-   "pushed_days_ago": 6,
-   "created_days_ago": 256,
+   "pushed_days_ago": 7,
+   "created_days_ago": 257,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -3529,7 +3643,7 @@
    "install": [
     "npx skills add alchaincyf/nuwa-skill --skill <andrej-karpathy-perspective|elon-musk-perspective|feynman-perspective|ilya-sutskever-perspective|mrbeast-perspective>"
    ],
-   "score": 40.49,
+   "score": 40.44,
    "_info": {
     "skills": [
      "andrej-karpathy-perspective",
@@ -3554,231 +3668,6 @@
     "marketplace": null,
     "has_hooks": false,
     "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "wshobson/agents",
-   "url": "https://github.com/wshobson/agents",
-   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valida",
-   "kind": "plugin",
-   "stacks": [
-    "python",
-    "fastapi",
-    "unity",
-    "docker",
-    "csharp"
-   ],
-   "categories": [
-    "workflow",
-    "review",
-    "testing",
-    "frontend",
-    "docs",
-    "security",
-    "db",
-    "devops",
-    "mcp",
-    "memory"
-   ],
-   "skills": [
-    "accessibility-compliance",
-    "ai-debt-detector",
-    "airflow-dag-patterns",
-    "angular-migration",
-    "anti-reversing-techniques",
-    "api-design-principles",
-    "architecture-decision-records",
-    "architecture-patterns",
-    "async-python-patterns",
-    "attack-tree-construction"
-   ],
-   "plugins": [
-    "documentation-standards",
-    "code-documentation",
-    "debugging-toolkit",
-    "git-pr-workflows",
-    "operating-kit",
-    "backend-development",
-    "frontend-mobile-development",
-    "full-stack-orchestration",
-    "unit-testing",
-    "tdd-workflows"
-   ],
-   "commands": [
-    "accessibility-audit",
-    "ai-assistant",
-    "ai-review",
-    "api-mock",
-    "approve-review",
-    "audit-chain",
-    "block-no-verify",
-    "business-case",
-    "c4-architecture",
-    "certify"
-   ],
-   "stars": 43858,
-   "weekly_stars": 602.0,
-   "growth_method": "estimate",
-   "pushed_days_ago": 2,
-   "created_days_ago": 510,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add wshobson/agents",
-    "/plugin install documentation-standards@claude-code-workflows",
-    "/plugin install code-documentation@claude-code-workflows",
-    "/plugin install debugging-toolkit@claude-code-workflows",
-    "/plugin install git-pr-workflows@claude-code-workflows",
-    "/plugin install operating-kit@claude-code-workflows"
-   ],
-   "score": 40.34,
-   "_info": {
-    "skills": [
-     "accessibility-compliance",
-     "ai-debt-detector",
-     "airflow-dag-patterns",
-     "angular-migration",
-     "anti-reversing-techniques",
-     "api-design-principles",
-     "architecture-decision-records",
-     "architecture-patterns",
-     "async-python-patterns",
-     "attack-tree-construction",
-     "auth-implementation-patterns",
-     "avoid-ai-writing",
-     "backtesting-frameworks",
-     "bash-defensive-patterns",
-     "bats-testing-patterns",
-     "bazel-build-optimization",
-     "before-you-build",
-     "billing-automation",
-     "binary-analysis-patterns",
-     "block-no-verify-hook",
-     "brand-landingpage",
-     "changelog-automation",
-     "checkpoint-promotion",
-     "code-review-excellence",
-     "competitive-landscape",
-     "connectivity-triage",
-     "context-driven-development",
-     "cost-optimization",
-     "cqrs-implementation",
-     "data-quality-frameworks",
-     "data-storytelling",
-     "database-migration",
-     "dataset-curation",
-     "dbt-transformation-patterns",
-     "debugging-strategies",
-     "defi-protocol-templates",
-     "dependency-upgrade",
-     "deployment-pipeline-design",
-     "design-system-patterns",
-     "distributed-tracing",
-     "dotnet-backend-patterns",
-     "e2e-testing-patterns",
-     "embedding-strategies",
-     "employment-contract-templates",
-     "error-handling-patterns",
-     "eval-harness-first",
-     "evaluation-methodology",
-     "event-store-design",
-     "fastapi-templates",
-     "file-conversion"
-    ],
-    "plugins": [
-     "documentation-standards",
-     "code-documentation",
-     "debugging-toolkit",
-     "git-pr-workflows",
-     "operating-kit",
-     "backend-development",
-     "frontend-mobile-development",
-     "full-stack-orchestration",
-     "unit-testing",
-     "tdd-workflows",
-     "code-refactoring",
-     "dependency-management",
-     "error-debugging",
-     "team-collaboration",
-     "llm-application-dev",
-     "llm-finetuning",
-     "agent-orchestration",
-     "context-management",
-     "machine-learning-ops",
-     "data-engineering",
-     "incident-response",
-     "error-diagnostics",
-     "distributed-debugging",
-     "observability-monitoring",
-     "deployment-strategies",
-     "deployment-validation",
-     "kubernetes-operations",
-     "cloud-infrastructure",
-     "cicd-automation",
-     "application-performance"
-    ],
-    "commands": [
-     "accessibility-audit",
-     "ai-assistant",
-     "ai-review",
-     "api-mock",
-     "approve-review",
-     "audit-chain",
-     "block-no-verify",
-     "business-case",
-     "c4-architecture",
-     "certify",
-     "code-explain",
-     "code-migrate",
-     "compare",
-     "compliance-check",
-     "component-scaffold",
-     "config-validate",
-     "context-restore",
-     "context-save",
-     "cost-optimize",
-     "create-component",
-     "data-driven-feature",
-     "data-pipeline",
-     "debug-trace",
-     "deps-audit",
-     "deps-upgrade",
-     "design-review",
-     "design-system-setup",
-     "doc-generate",
-     "error-analysis",
-     "error-trace",
-     "eval",
-     "feature-development",
-     "financial-projections",
-     "finetune",
-     "full-review",
-     "full-stack-feature",
-     "git-workflow",
-     "implement",
-     "improve-agent",
-     "incident-response",
-     "issue",
-     "langchain-agent",
-     "legacy-modernize",
-     "list-pending",
-     "manage",
-     "market-opportunity",
-     "migration-observability",
-     "ml-pipeline",
-     "monitor-setup",
-     "multi-agent-optimize"
-    ],
-    "marketplace": "claude-code-workflows",
-    "has_hooks": true,
-    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -3810,11 +3699,11 @@
     "egm"
    ],
    "commands": [],
-   "stars": 27416,
-   "weekly_stars": 2041.6,
+   "stars": 27515,
+   "weekly_stars": 2027.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 94,
+   "created_days_ago": 95,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -3881,11 +3770,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 42194,
-   "weekly_stars": 534.1,
+   "stars": 42234,
+   "weekly_stars": 533.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 553,
+   "created_days_ago": 554,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -3971,11 +3860,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 62747,
+   "stars": 62777,
    "weekly_stars": 130.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 3373,
+   "created_days_ago": 3374,
    "license": null,
    "official": false,
    "risk": {
@@ -3991,6 +3880,50 @@
    "_info": {
     "skills": [
      "chinese-indie-dev"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "Vincentwei1021/video-shotcraft",
+   "url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) ",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "review",
+    "frontend"
+   ],
+   "skills": [
+    "video-shotcraft"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 27723,
+   "weekly_stars": 1285.2,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 151,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add Vincentwei1021/video-shotcraft"
+   ],
+   "score": 39.85,
+   "_info": {
+    "skills": [
+     "video-shotcraft"
     ],
     "plugins": [],
     "commands": [],
@@ -4021,11 +3954,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 48295,
+   "stars": 48339,
    "weekly_stars": 240.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 1404,
+   "created_days_ago": 1405,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4037,7 +3970,7 @@
    "install": [
     "npx skills add LibreChat-AI/LibreChat --skill <codebase-design|e2e-deployment-skill|e2e-removed-file-skill|improve-codebase-architecture>"
    ],
-   "score": 39.84,
+   "score": 39.85,
    "_info": {
     "skills": [
      "codebase-design",
@@ -4050,161 +3983,6 @@
     "marketplace": null,
     "has_hooks": true,
     "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "Vincentwei1021/video-shotcraft",
-   "url": "https://github.com/Vincentwei1021/video-shotcraft",
-   "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) ",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "review",
-    "frontend"
-   ],
-   "skills": [
-    "video-shotcraft"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 27512,
-   "weekly_stars": 1283.9,
-   "growth_method": "estimate",
-   "pushed_days_ago": 2,
-   "created_days_ago": 150,
-   "license": "Apache-2.0",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Vincentwei1021/video-shotcraft"
-   ],
-   "score": 39.7,
-   "_info": {
-    "skills": [
-     "video-shotcraft"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "xerj-org/xerj",
-   "url": "https://github.com/xerj-org/xerj",
-   "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a",
-   "kind": "plugin",
-   "stacks": [
-    "rust"
-   ],
-   "categories": [
-    "docs",
-    "db",
-    "mcp",
-    "memory"
-   ],
-   "skills": [
-    "skill",
-    "xerj",
-    "xerj-code",
-    "xerj-knowledge"
-   ],
-   "plugins": [
-    "xerj",
-    "xerj-knowledge"
-   ],
-   "commands": [
-    "find",
-    "index"
-   ],
-   "stars": 27511,
-   "weekly_stars": 1132.8,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 170,
-   "license": "Apache-2.0",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add xerj-org/xerj",
-    "/plugin install xerj@xerj",
-    "/plugin install xerj-knowledge@xerj"
-   ],
-   "score": 39.7,
-   "_info": {
-    "skills": [
-     "skill",
-     "xerj",
-     "xerj-code",
-     "xerj-knowledge"
-    ],
-    "plugins": [
-     "xerj",
-     "xerj-knowledge"
-    ],
-    "commands": [
-     "find",
-     "index"
-    ],
-    "marketplace": "xerj",
-    "has_hooks": false,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "alchaincyf/huashu-design",
-   "url": "https://github.com/alchaincyf/huashu-design",
-   "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "frontend"
-   ],
-   "skills": [
-    "huashu-design"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 32425,
-   "weekly_stars": 941.8,
-   "growth_method": "estimate",
-   "pushed_days_ago": 6,
-   "created_days_ago": 241,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add alchaincyf/huashu-design"
-   ],
-   "score": 39.65,
-   "_info": {
-    "skills": [
-     "huashu-design"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
     "has_scripts": true
    }
   },
@@ -4222,11 +4000,11 @@
    "skills": [],
    "plugins": [],
    "commands": [],
-   "stars": 37609,
-   "weekly_stars": 415.9,
+   "stars": 37616,
+   "weekly_stars": 415.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 633,
+   "created_days_ago": 634,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -4250,25 +4028,25 @@
    }
   },
   {
-   "repo": "JuneYaooo/rea-video",
-   "url": "https://github.com/JuneYaooo/rea-video",
-   "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "kind": "plugin",
+   "repo": "alchaincyf/huashu-design",
+   "url": "https://github.com/alchaincyf/huashu-design",
+   "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & a",
+   "kind": "skill",
    "stacks": [],
-   "categories": [],
+   "categories": [
+    "frontend"
+   ],
    "skills": [
-    "rea-video"
+    "huashu-design"
    ],
-   "plugins": [
-    "rea-video"
-   ],
+   "plugins": [],
    "commands": [],
-   "stars": 19689,
-   "weekly_stars": 2871.3,
+   "stars": 32483,
+   "weekly_stars": 939.6,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 48,
-   "license": "Apache-2.0",
+   "pushed_days_ago": 7,
+   "created_days_ago": 242,
+   "license": "MIT",
    "official": false,
    "risk": {
     "hooks": false,
@@ -4277,19 +4055,16 @@
     "new_repo": false
    },
    "install": [
-    "/plugin marketplace add JuneYaooo/rea-video",
-    "/plugin install rea-video@rea-video"
+    "npx skills add alchaincyf/huashu-design"
    ],
-   "score": 39.63,
+   "score": 39.6,
    "_info": {
     "skills": [
-     "rea-video"
+     "huashu-design"
     ],
-    "plugins": [
-     "rea-video"
-    ],
+    "plugins": [],
     "commands": [],
-    "marketplace": "rea-video",
+    "marketplace": null,
     "has_hooks": false,
     "has_mcp": false,
     "has_scripts": true
@@ -4320,11 +4095,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 31305,
-   "weekly_stars": 686.9,
+   "stars": 31310,
+   "weekly_stars": 684.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 319,
+   "created_days_ago": 320,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4425,11 +4200,11 @@
    "commands": [
     "skillspector"
    ],
-   "stars": 29906,
-   "weekly_stars": 772.5,
+   "stars": 29977,
+   "weekly_stars": 771.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 271,
+   "created_days_ago": 272,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -4515,11 +4290,11 @@
     "rust-anything"
    ],
    "commands": [],
-   "stars": 17146,
-   "weekly_stars": 4000.7,
+   "stars": 17311,
+   "weekly_stars": 3908.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 30,
+   "created_days_ago": 31,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4532,7 +4307,7 @@
     "/plugin marketplace add erkamyaman/rust-anything",
     "/plugin install rust-anything@rust-anything"
    ],
-   "score": 39.54,
+   "score": 39.55,
    "_info": {
     "skills": [
      "rust-anything"
@@ -4590,11 +4365,11 @@
     "admin",
     "all-tools"
    ],
-   "stars": 35071,
-   "weekly_stars": 462.3,
+   "stars": 35099,
+   "weekly_stars": 461.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 531,
+   "created_days_ago": 532,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4606,7 +4381,7 @@
    "install": [
     "npx skills add davila7/claude-code-templates --skill <3d-web-experience|ab-test-setup|abc-xyz-segmentation|academic-cv-builder|academy-guide>"
    ],
-   "score": 39.53,
+   "score": 39.54,
    "_info": {
     "skills": [
      "3d-web-experience",
@@ -4737,11 +4512,11 @@
     "ego"
    ],
    "commands": [],
-   "stars": 28289,
-   "weekly_stars": 811.6,
+   "stars": 28435,
+   "weekly_stars": 812.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 244,
+   "created_days_ago": 245,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4754,7 +4529,7 @@
     "/plugin marketplace add citrolabs/ego-lite",
     "/plugin install ego@ego-agent-skills"
    ],
-   "score": 39.45,
+   "score": 39.47,
    "_info": {
     "skills": [
      "ego-browser",
@@ -4767,6 +4542,53 @@
     "commands": [],
     "marketplace": "ego-agent-skills",
     "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "chatboxai/chatbox",
+   "url": "https://github.com/chatboxai/chatbox",
+   "description": "Powerful AI Client",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "memory"
+   ],
+   "skills": [
+    "cherry-pick-pro",
+    "i18n-translate",
+    "session-rag-eval"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 42803,
+   "weekly_stars": 216.8,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 1382,
+   "license": "GPL-3.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add chatboxai/chatbox --skill <cherry-pick-pro|i18n-translate|session-rag-eval>"
+   ],
+   "score": 39.38,
+   "_info": {
+    "skills": [
+     "cherry-pick-pro",
+     "i18n-translate",
+     "session-rag-eval"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
     "has_mcp": false,
     "has_scripts": true
    }
@@ -4804,11 +4626,11 @@
     "review",
     "sync-branch"
    ],
-   "stars": 29221,
-   "weekly_stars": 635.2,
+   "stars": 29237,
+   "weekly_stars": 633.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 322,
+   "created_days_ago": 323,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -4896,11 +4718,11 @@
     "pwf",
     "pwf-status"
    ],
-   "stars": 28629,
-   "weekly_stars": 577.5,
+   "stars": 28653,
+   "weekly_stars": 576.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 347,
+   "created_days_ago": 348,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -4940,50 +4762,52 @@
    }
   },
   {
-   "repo": "latent-spaces/brag",
-   "url": "https://github.com/latent-spaces/brag",
-   "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [],
+   "repo": "reactive-resume/reactive-resume",
+   "url": "https://github.com/reactive-resume/reactive-resume",
+   "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+   "kind": "skill",
+   "stacks": [
+    "java",
+    "typescript",
+    "javascript",
+    "react"
+   ],
+   "categories": [
+    "mcp"
+   ],
    "skills": [
-    "brag",
-    "brag-slim"
+    "fill-translations",
+    "release"
    ],
-   "plugins": [
-    "brag"
-   ],
+   "plugins": [],
    "commands": [],
-   "stars": 24358,
-   "weekly_stars": 931.7,
+   "stars": 46696,
+   "weekly_stars": 133.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 183,
+   "created_days_ago": 2458,
    "license": "MIT",
    "official": false,
    "risk": {
-    "hooks": false,
+    "hooks": true,
     "scripts": true,
     "no_license": false,
     "new_repo": false
    },
    "install": [
-    "/plugin marketplace add latent-spaces/brag",
-    "/plugin install brag@brag"
+    "npx skills add reactive-resume/reactive-resume --skill <fill-translations|release>"
    ],
-   "score": 39.14,
+   "score": 39.15,
    "_info": {
     "skills": [
-     "brag",
-     "brag-slim"
+     "fill-translations",
+     "release"
     ],
-    "plugins": [
-     "brag"
-    ],
+    "plugins": [],
     "commands": [],
-    "marketplace": "brag",
-    "has_hooks": false,
-    "has_mcp": false,
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -5022,11 +4846,11 @@
     "readme",
     "summary"
    ],
-   "stars": 47827,
-   "weekly_stars": 122.4,
+   "stars": 47830,
+   "weekly_stars": 122.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 2736,
+   "created_days_ago": 2737,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -5076,6 +4900,54 @@
    }
   },
   {
+   "repo": "latent-spaces/brag",
+   "url": "https://github.com/latent-spaces/brag",
+   "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [],
+   "skills": [
+    "brag",
+    "brag-slim"
+   ],
+   "plugins": [
+    "brag"
+   ],
+   "commands": [],
+   "stars": 24432,
+   "weekly_stars": 929.5,
+   "growth_method": "estimate",
+   "pushed_days_ago": 1,
+   "created_days_ago": 184,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add latent-spaces/brag",
+    "/plugin install brag@brag"
+   ],
+   "score": 39.08,
+   "_info": {
+    "skills": [
+     "brag",
+     "brag-slim"
+    ],
+    "plugins": [
+     "brag"
+    ],
+    "commands": [],
+    "marketplace": "brag",
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "QwenLM/qwen-code",
    "url": "https://github.com/QwenLM/qwen-code",
    "description": "An open-source AI coding agent that lives in your terminal.",
@@ -5116,11 +4988,11 @@
     "readme",
     "skill"
    ],
-   "stars": 31427,
-   "weekly_stars": 408.1,
+   "stars": 31449,
+   "weekly_stars": 407.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 539,
+   "created_days_ago": 540,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -5229,11 +5101,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 38728,
-   "weekly_stars": 207.3,
+   "stars": 38776,
+   "weekly_stars": 207.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 1308,
+   "created_days_ago": 1309,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -5245,7 +5117,7 @@
    "install": [
     "npx skills add langfuse/langfuse --skill <add-model-price|add-to-dependabot-csv|agent-setup-maintenance|analyze-cloud-costs|backend-dev-guidelines>"
    ],
-   "score": 39.03,
+   "score": 39.04,
    "_info": {
     "skills": [
      "add-model-price",
@@ -5313,11 +5185,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 28271,
-   "weekly_stars": 461.3,
+   "stars": 28347,
+   "weekly_stars": 461.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 429,
+   "created_days_ago": 430,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -5345,6 +5217,118 @@
     "plugins": [],
     "commands": [],
     "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "cursor/plugins",
+   "url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "review",
+    "frontend",
+    "docs",
+    "devops"
+   ],
+   "skills": [
+    "add-dictation",
+    "add-read-aloud",
+    "add-voice",
+    "advisor",
+    "architect",
+    "arena",
+    "automate-me",
+    "benchmark-checklist",
+    "blast-radius",
+    "bro"
+   ],
+   "plugins": [
+    "origin-apps",
+    "pstack"
+   ],
+   "commands": [],
+   "stars": 26019,
+   "weekly_stars": 553.6,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 329,
+   "license": null,
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": true,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add cursor/plugins",
+    "/plugin install origin-apps@cursor-plugins",
+    "/plugin install pstack@cursor-plugins"
+   ],
+   "score": 38.82,
+   "_info": {
+    "skills": [
+     "add-dictation",
+     "add-read-aloud",
+     "add-voice",
+     "advisor",
+     "architect",
+     "arena",
+     "automate-me",
+     "benchmark-checklist",
+     "blast-radius",
+     "bro",
+     "build-figma",
+     "cancel-ralph",
+     "check-agent-compatibility",
+     "check-compiler-errors",
+     "cli-for-agents",
+     "continual-learning",
+     "control-cli",
+     "control-ui",
+     "correct",
+     "create-formal-verification-skill",
+     "create-learning-path",
+     "create-plugin-scaffold",
+     "create-verification-skill",
+     "cursor-sdk",
+     "debug-voice",
+     "deslop",
+     "docs-canvas",
+     "dyl-mode",
+     "dyl-ready-pr",
+     "dyl-review",
+     "figure-it-out",
+     "fix-ci",
+     "fix-merge-conflicts",
+     "get-pr-comments",
+     "google-docs",
+     "google-drive",
+     "google-sheets",
+     "google-slides",
+     "how",
+     "in-your-own-words",
+     "interrogate",
+     "ketchup",
+     "ketchup-video",
+     "loop-on-ci",
+     "maintain-formal-verification-skill",
+     "maintain-verification-skill",
+     "make-bot-ui",
+     "make-pr-easy-to-review",
+     "new-branch-and-pr",
+     "no-comments"
+    ],
+    "plugins": [
+     "origin-apps",
+     "pstack"
+    ],
+    "commands": [],
+    "marketplace": "cursor-plugins",
     "has_hooks": true,
     "has_mcp": true,
     "has_scripts": true
@@ -5403,11 +5387,11 @@
     "cs-arquiteto",
     "cs-bizops"
    ],
-   "stars": 31362,
-   "weekly_stars": 517.8,
+   "stars": 31389,
+   "weekly_stars": 517.0,
    "growth_method": "estimate",
    "pushed_days_ago": 12,
-   "created_days_ago": 424,
+   "created_days_ago": 425,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -5569,6 +5553,135 @@
    }
   },
   {
+   "repo": "pascalorg/editor",
+   "url": "https://github.com/pascalorg/editor",
+   "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "review",
+    "frontend",
+    "mcp"
+   ],
+   "skills": [
+    "architect",
+    "open-pr",
+    "pascal-3d",
+    "review-architecture"
+   ],
+   "plugins": [
+    "pascal-agent-skills"
+   ],
+   "commands": [],
+   "stars": 26298,
+   "weekly_stars": 431.1,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 427,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add pascalorg/editor",
+    "/plugin install pascal-agent-skills@pascal"
+   ],
+   "score": 38.6,
+   "_info": {
+    "skills": [
+     "architect",
+     "open-pr",
+     "pascal-3d",
+     "review-architecture"
+    ],
+    "plugins": [
+     "pascal-agent-skills"
+    ],
+    "commands": [],
+    "marketplace": "pascal",
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "different-ai/openwork",
+   "url": "https://github.com/different-ai/openwork",
+   "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "testing",
+    "mcp"
+   ],
+   "skills": [
+    "add-a-feature",
+    "connect-openwork-mcp",
+    "drive-desktop-cdp",
+    "dry-run-a-risky-change",
+    "fake-model-faults",
+    "gateway-ip-changes",
+    "install-openwork",
+    "open-a-pr",
+    "openwork-connect",
+    "run-tests"
+   ],
+   "plugins": [],
+   "commands": [
+    "browser-setup",
+    "hello-stranger"
+   ],
+   "stars": 24813,
+   "weekly_stars": 513.9,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 338,
+   "license": "NOASSERTION",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add different-ai/openwork --skill <add-a-feature|connect-openwork-mcp|drive-desktop-cdp|dry-run-a-risky-change|fake-model-faults>"
+   ],
+   "score": 38.6,
+   "_info": {
+    "skills": [
+     "add-a-feature",
+     "connect-openwork-mcp",
+     "drive-desktop-cdp",
+     "dry-run-a-risky-change",
+     "fake-model-faults",
+     "gateway-ip-changes",
+     "install-openwork",
+     "open-a-pr",
+     "openwork-connect",
+     "run-tests",
+     "set-up-openwork-slack",
+     "set-up-openwork-team",
+     "verify-openwork",
+     "workspace-guide",
+     "write-a-spec"
+    ],
+    "plugins": [],
+    "commands": [
+     "browser-setup",
+     "hello-stranger"
+    ],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "topoteretes/cognee",
    "url": "https://github.com/topoteretes/cognee",
    "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
@@ -5596,11 +5709,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 34047,
-   "weekly_stars": 195.7,
+   "stars": 34060,
+   "weekly_stars": 195.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 1218,
+   "created_days_ago": 1219,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -5652,6 +5765,86 @@
    }
   },
   {
+   "repo": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No clou",
+   "kind": "plugin",
+   "stacks": [
+    "python"
+   ],
+   "categories": [
+    "review",
+    "frontend",
+    "devops",
+    "mcp",
+    "memory"
+   ],
+   "skills": [
+    "build-artifacts",
+    "ci-pipeline-synthesizer",
+    "code-review",
+    "concurrent-branches",
+    "cross-surface-changes",
+    "defect-reports",
+    "destructive-operations",
+    "edge-probe",
+    "ffmpeg-skill",
+    "first-try-probe"
+   ],
+   "plugins": [
+    "ffmpeg-skill"
+   ],
+   "commands": [],
+   "stars": 17520,
+   "weekly_stars": 1168.0,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 105,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add kajisho5/ffmpeg-skill",
+    "/plugin install ffmpeg-skill@ffmpeg-skill"
+   ],
+   "score": 38.38,
+   "_info": {
+    "skills": [
+     "build-artifacts",
+     "ci-pipeline-synthesizer",
+     "code-review",
+     "concurrent-branches",
+     "cross-surface-changes",
+     "defect-reports",
+     "destructive-operations",
+     "edge-probe",
+     "ffmpeg-skill",
+     "first-try-probe",
+     "git-hygiene",
+     "github-actions",
+     "mcp-server-design",
+     "release-management",
+     "reproducing-ci-locally",
+     "review-page-ui",
+     "sibling-sweep",
+     "verifying-external-behavior"
+    ],
+    "plugins": [
+     "ffmpeg-skill"
+    ],
+    "commands": [],
+    "marketplace": "ffmpeg-skill",
+    "has_hooks": false,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "VoltAgent/awesome-claude-code-subagents",
    "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
    "description": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
@@ -5674,11 +5867,11 @@
     "voltagent-research"
    ],
    "commands": [],
-   "stars": 27356,
-   "weekly_stars": 379.9,
+   "stars": 27387,
+   "weekly_stars": 379.6,
    "growth_method": "estimate",
-   "pushed_days_ago": 4,
-   "created_days_ago": 504,
+   "pushed_days_ago": 5,
+   "created_days_ago": 505,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -5695,7 +5888,7 @@
     "/plugin install voltagent-qa-sec@voltagent-subagents",
     "/plugin install voltagent-data-ai@voltagent-subagents"
    ],
-   "score": 38.34,
+   "score": 38.29,
    "_info": {
     "skills": [],
     "plugins": [
@@ -5715,6 +5908,111 @@
     "has_hooks": false,
     "has_mcp": false,
     "has_scripts": false
+   }
+  },
+  {
+   "repo": "openbot-hub/openbot",
+   "url": "https://github.com/openbot-hub/openbot",
+   "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+   "kind": "skill",
+   "stacks": [
+    "typescript"
+   ],
+   "categories": [
+    "review",
+    "frontend",
+    "security"
+   ],
+   "skills": [
+    "acceptance-check",
+    "accessibility-audit",
+    "account-brief",
+    "agent-chat-healthcheck",
+    "agent-designer",
+    "alt-text",
+    "api-skill-builder",
+    "architect",
+    "arena",
+    "automate-me"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 17751,
+   "weekly_stars": 978.4,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 127,
+   "license": "NOASSERTION",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add openbot-hub/openbot --skill <acceptance-check|accessibility-audit|account-brief|agent-chat-healthcheck|agent-designer>"
+   ],
+   "score": 38.24,
+   "_info": {
+    "skills": [
+     "acceptance-check",
+     "accessibility-audit",
+     "account-brief",
+     "agent-chat-healthcheck",
+     "agent-designer",
+     "alt-text",
+     "api-skill-builder",
+     "architect",
+     "arena",
+     "automate-me",
+     "babysit",
+     "benchmark-checklist",
+     "biome-anti-slop",
+     "blast-radius",
+     "bro",
+     "bug-triage",
+     "build-spec",
+     "call-scorecard",
+     "campaign-analysis",
+     "care-log",
+     "change-review",
+     "competitor-comparison",
+     "correct",
+     "create-formal-verification-skill",
+     "create-verification-skill",
+     "custom-server",
+     "custom-server-plan",
+     "daily-brief",
+     "data-quality-review",
+     "decision-quality-check",
+     "distinctive-frontend-design",
+     "eggbot-getting-started",
+     "evidence-brief",
+     "figure-it-out",
+     "grok-bot",
+     "hermes-agent",
+     "hill-climb",
+     "hiring-scorecard",
+     "how",
+     "in-your-own-words",
+     "interface-critique",
+     "internal-communications",
+     "interrogate",
+     "ketchup",
+     "ketchup-video",
+     "launch-notes",
+     "maintain-formal-verification-skill",
+     "maintain-verification-skill",
+     "make-bot-ui",
+     "meeting-actions"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
    }
   },
   {
@@ -5739,11 +6037,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 25100,
-   "weekly_stars": 340.5,
+   "stars": 25110,
+   "weekly_stars": 340.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 516,
+   "created_days_ago": 517,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -5807,11 +6105,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 20116,
-   "weekly_stars": 643.0,
+   "stars": 20225,
+   "weekly_stars": 643.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 219,
+   "created_days_ago": 220,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -5823,7 +6121,7 @@
    "install": [
     "npx skills add nexu-io/openmotion --skill <8-bit-orbit-video-template|ad-creative|add-byok-provider|after-hours-editorial-template|agent-browser>"
    ],
-   "score": 38.2,
+   "score": 38.21,
    "_info": {
     "skills": [
      "8-bit-orbit-video-template",
@@ -5886,111 +6184,6 @@
    }
   },
   {
-   "repo": "openbot-hub/openbot",
-   "url": "https://github.com/openbot-hub/openbot",
-   "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-   "kind": "skill",
-   "stacks": [
-    "typescript"
-   ],
-   "categories": [
-    "review",
-    "frontend",
-    "security"
-   ],
-   "skills": [
-    "acceptance-check",
-    "accessibility-audit",
-    "account-brief",
-    "agent-chat-healthcheck",
-    "agent-designer",
-    "alt-text",
-    "api-skill-builder",
-    "architect",
-    "arena",
-    "automate-me"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 17517,
-   "weekly_stars": 973.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 126,
-   "license": "NOASSERTION",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add openbot-hub/openbot --skill <acceptance-check|accessibility-audit|account-brief|agent-chat-healthcheck|agent-designer>"
-   ],
-   "score": 38.19,
-   "_info": {
-    "skills": [
-     "acceptance-check",
-     "accessibility-audit",
-     "account-brief",
-     "agent-chat-healthcheck",
-     "agent-designer",
-     "alt-text",
-     "api-skill-builder",
-     "architect",
-     "arena",
-     "automate-me",
-     "babysit",
-     "benchmark-checklist",
-     "biome-anti-slop",
-     "blast-radius",
-     "bro",
-     "bug-triage",
-     "build-spec",
-     "call-scorecard",
-     "campaign-analysis",
-     "care-log",
-     "change-review",
-     "competitor-comparison",
-     "correct",
-     "create-formal-verification-skill",
-     "create-verification-skill",
-     "custom-server",
-     "custom-server-plan",
-     "daily-brief",
-     "data-quality-review",
-     "decision-quality-check",
-     "distinctive-frontend-design",
-     "eggbot-getting-started",
-     "evidence-brief",
-     "figure-it-out",
-     "grok-bot",
-     "hermes-agent",
-     "hill-climb",
-     "hiring-scorecard",
-     "how",
-     "in-your-own-words",
-     "interface-critique",
-     "internal-communications",
-     "interrogate",
-     "ketchup",
-     "ketchup-video",
-     "launch-notes",
-     "maintain-formal-verification-skill",
-     "maintain-verification-skill",
-     "make-bot-ui",
-     "meeting-actions"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "microsoft/SkillOpt",
    "url": "https://github.com/microsoft/SkillOpt",
    "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
@@ -6008,11 +6201,11 @@
     "skillopt-sleep",
     "skillopt-sleep-handoff"
    ],
-   "stars": 20026,
-   "weekly_stars": 631.5,
+   "stars": 20051,
+   "weekly_stars": 629.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 222,
+   "created_days_ago": 223,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -6038,58 +6231,6 @@
     "marketplace": null,
     "has_hooks": true,
     "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "zhouxiaoka/autoclip",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "mcp"
-   ],
-   "skills": [
-    "autoclip",
-    "product-board",
-    "template-cloner"
-   ],
-   "plugins": [
-    "autoclip"
-   ],
-   "commands": [],
-   "stars": 24383,
-   "weekly_stars": 323.9,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 527,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add zhouxiaoka/autoclip",
-    "/plugin install autoclip@autoclip"
-   ],
-   "score": 38.09,
-   "_info": {
-    "skills": [
-     "autoclip",
-     "product-board",
-     "template-cloner"
-    ],
-    "plugins": [
-     "autoclip"
-    ],
-    "commands": [],
-    "marketplace": "autoclip",
-    "has_hooks": true,
-    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -6120,11 +6261,11 @@
     "aris"
    ],
    "commands": [],
-   "stars": 20981,
-   "weekly_stars": 522.7,
+   "stars": 21025,
+   "weekly_stars": 521.9,
    "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 281,
+   "pushed_days_ago": 2,
+   "created_days_ago": 282,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -6137,7 +6278,7 @@
     "/plugin marketplace add wanshuiyin/Auto-claude-code-research-in-sleep",
     "/plugin install aris@aris"
    ],
-   "score": 38.05,
+   "score": 37.99,
    "_info": {
     "skills": [
      "ablation-planner",
@@ -6250,11 +6391,11 @@
     "discover",
     "document-app"
    ],
-   "stars": 28806,
-   "weekly_stars": 695.3,
+   "stars": 28822,
+   "weekly_stars": 693.3,
    "growth_method": "estimate",
-   "pushed_days_ago": 38,
-   "created_days_ago": 290,
+   "pushed_days_ago": 39,
+   "created_days_ago": 291,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -6271,7 +6412,7 @@
     "/plugin install pm-market-research@pm-skills",
     "/plugin install pm-data-analytics@pm-skills"
    ],
-   "score": 37.91,
+   "score": 37.89,
    "_info": {
     "skills": [
      "ab-test-analysis",
@@ -6415,11 +6556,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 23409,
-   "weekly_stars": 294.2,
+   "stars": 23418,
+   "weekly_stars": 293.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 557,
+   "created_days_ago": 558,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -6459,6 +6600,117 @@
    }
   },
   {
+   "repo": "atuinsh/atuin",
+   "url": "https://github.com/atuinsh/atuin",
+   "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+   "kind": "skill",
+   "stacks": [
+    "rust"
+   ],
+   "categories": [
+    "mcp",
+    "memory"
+   ],
+   "skills": [
+    "hunk",
+    "reconsider",
+    "release"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 33012,
+   "weekly_stars": 102.0,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 2265,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add atuinsh/atuin --skill <hunk|reconsider|release>"
+   ],
+   "score": 37.85,
+   "_info": {
+    "skills": [
+     "hunk",
+     "reconsider",
+     "release"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "voyager-crew/voyager",
+   "url": "https://github.com/voyager-crew/voyager",
+   "description": "Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "docs"
+   ],
+   "skills": [
+    "contribution-triage",
+    "create-voyager-plugin",
+    "pr-description",
+    "record-feature-clip",
+    "release",
+    "update-safari-extension",
+    "verify-in-browser",
+    "voyager-contribute",
+    "write-voyager-plugin",
+    "writing-docs"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 20978,
+   "weekly_stars": 334.5,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 439,
+   "license": "GPL-3.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add voyager-crew/voyager --skill <contribution-triage|create-voyager-plugin|pr-description|record-feature-clip|release>"
+   ],
+   "score": 37.67,
+   "_info": {
+    "skills": [
+     "contribution-triage",
+     "create-voyager-plugin",
+     "pr-description",
+     "record-feature-clip",
+     "release",
+     "update-safari-extension",
+     "verify-in-browser",
+     "voyager-contribute",
+     "write-voyager-plugin",
+     "writing-docs"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "genspark-ai/genoffice",
    "url": "https://github.com/genspark-ai/genoffice",
    "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and",
@@ -6482,11 +6734,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 15175,
-   "weekly_stars": 769.7,
+   "stars": 15291,
+   "weekly_stars": 770.1,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 138,
+   "created_days_ago": 139,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -6498,7 +6750,7 @@
    "install": [
     "npx skills add genspark-ai/genoffice --skill <brand-copy|budget-planner|business-plan|business-report|campaign-planner>"
    ],
-   "score": 37.53,
+   "score": 37.55,
    "_info": {
     "skills": [
      "brand-copy",
@@ -6577,11 +6829,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 17486,
-   "weekly_stars": 483.8,
+   "stars": 17495,
+   "weekly_stars": 482.1,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 253,
+   "created_days_ago": 254,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -6630,6 +6882,51 @@
    }
   },
   {
+   "repo": "Lakr233/vphone-cli",
+   "url": "https://github.com/Lakr233/vphone-cli",
+   "description": "Run a virtual iPhone on an Apple Silicon Mac.",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [],
+   "skills": [
+    "authoring-patch-sets",
+    "kernel-analysis-vphone600",
+    "vphone-guest-control"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 17492,
+   "weekly_stars": 416.5,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 294,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": false,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add Lakr233/vphone-cli --skill <authoring-patch-sets|kernel-analysis-vphone600|vphone-guest-control>"
+   ],
+   "score": 37.34,
+   "_info": {
+    "skills": [
+     "authoring-patch-sets",
+     "kernel-analysis-vphone600",
+     "vphone-guest-control"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": false
+   }
+  },
+  {
    "repo": "backnotprop/plannotator",
    "url": "https://github.com/backnotprop/plannotator",
    "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
@@ -6664,11 +6961,11 @@
     "plannotator-last",
     "plannotator-review"
    ],
-   "stars": 17486,
-   "weekly_stars": 345.8,
+   "stars": 17540,
+   "weekly_stars": 345.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 354,
+   "created_days_ago": 355,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -6682,7 +6979,7 @@
     "/plugin install plannotator@plannotator",
     "/plugin install plannotator-run@plannotator"
    ],
-   "score": 37.16,
+   "score": 37.17,
    "_info": {
     "skills": [
      "diagram",
@@ -6719,237 +7016,6 @@
    }
   },
   {
-   "repo": "mdiri-ai/SoduWork",
-   "url": "https://github.com/mdiri-ai/SoduWork",
-   "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
-   "kind": "skill",
-   "stacks": [
-    "fastapi"
-   ],
-   "categories": [
-    "workflow",
-    "review",
-    "testing",
-    "frontend",
-    "docs",
-    "mcp"
-   ],
-   "skills": [
-    "agent-product-design",
-    "app-developer",
-    "brainstorming",
-    "browser-use",
-    "code-review",
-    "codebase-design",
-    "computer-use",
-    "delivery-check",
-    "diagnosing-bugs",
-    "dispatching-parallel-agents"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 10469,
-   "weekly_stars": 1495.6,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 49,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add mdiri-ai/SoduWork --skill <agent-product-design|app-developer|brainstorming|browser-use|code-review>"
-   ],
-   "score": 37.08,
-   "_info": {
-    "skills": [
-     "agent-product-design",
-     "app-developer",
-     "brainstorming",
-     "browser-use",
-     "code-review",
-     "codebase-design",
-     "computer-use",
-     "delivery-check",
-     "diagnosing-bugs",
-     "dispatching-parallel-agents",
-     "domain-modeling",
-     "executing-plans",
-     "finishing-a-development-branch",
-     "frontend-design",
-     "grill-with-docs",
-     "grilling",
-     "improve-codebase-architecture",
-     "mcp-studio",
-     "mcp-tools",
-     "office",
-     "pptx",
-     "product-incubator",
-     "prototype",
-     "purchase-check",
-     "receiving-code-review",
-     "requesting-code-review",
-     "resolving-merge-conflicts",
-     "skill-studio",
-     "subagent-driven-development",
-     "systematic-debugging",
-     "task",
-     "tdd",
-     "test-driven-development",
-     "using-git-worktrees",
-     "using-superpowers",
-     "verification-before-completion",
-     "wizard",
-     "writing-plans",
-     "writing-skills"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "ParadevAI/Paradev",
-   "url": "https://github.com/ParadevAI/Paradev",
-   "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "testing",
-    "frontend",
-    "db",
-    "devops",
-    "mcp"
-   ],
-   "skills": [
-    "10x",
-    "add-logging",
-    "automate",
-    "autumn",
-    "browser",
-    "build-a-dashboard",
-    "build-a-stripe-integration",
-    "cdp-verification",
-    "ci-triage",
-    "cloud-e2e-dev"
-   ],
-   "plugins": [
-    "superset"
-   ],
-   "commands": [
-    "canaryrelease",
-    "ci-check",
-    "clean-neon-branches",
-    "create-plan",
-    "create-pr",
-    "deslop",
-    "draft",
-    "paradev-automation",
-    "refresh-compare-pages",
-    "respond-to-pr-comments"
-   ],
-   "stars": 17495,
-   "weekly_stars": 290.9,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 421,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add ParadevAI/Paradev",
-    "/plugin install superset@superset"
-   ],
-   "score": 36.99,
-   "_info": {
-    "skills": [
-     "10x",
-     "add-logging",
-     "automate",
-     "autumn",
-     "browser",
-     "build-a-dashboard",
-     "build-a-stripe-integration",
-     "cdp-verification",
-     "ci-triage",
-     "cloud-e2e-dev",
-     "computer",
-     "contribute",
-     "db-migrations",
-     "debug-resend-delivery",
-     "debug-with-sentry",
-     "debug-with-traceroot",
-     "decide",
-     "dev-doctor",
-     "diagnose-ai-visibility",
-     "doctor",
-     "duplicate-sweep",
-     "environment",
-     "feedback",
-     "file-issue",
-     "find-in-circleback",
-     "find-in-granola",
-     "find-in-notion",
-     "find-in-sentry",
-     "find-in-superhuman",
-     "follow-up-from-granola",
-     "incident-triage",
-     "instrument-with-sazabi",
-     "integrations",
-     "investigate-production",
-     "issue-triage",
-     "mobile-android-verification",
-     "mobile-demo-film",
-     "mobile-demo-record",
-     "mobile-eas-dev",
-     "mobile-sim-verification",
-     "orchestrate",
-     "page",
-     "panes",
-     "paradev-mcp",
-     "plugins",
-     "prep-with-circleback",
-     "project-status",
-     "query-traceroot-metrics",
-     "redesign",
-     "refund-and-dispute"
-    ],
-    "plugins": [
-     "superset"
-    ],
-    "commands": [
-     "canaryrelease",
-     "ci-check",
-     "clean-neon-branches",
-     "create-plan",
-     "create-pr",
-     "deslop",
-     "draft",
-     "paradev-automation",
-     "refresh-compare-pages",
-     "respond-to-pr-comments",
-     "task",
-     "task-run"
-    ],
-    "marketplace": "superset",
-    "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "Imbad0202/academic-research-skills-codex",
    "url": "https://github.com/Imbad0202/academic-research-skills-codex",
    "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
@@ -6976,11 +7042,11 @@
     "ars-mark-read",
     "ars-outline"
    ],
-   "stars": 15887,
-   "weekly_stars": 473.2,
+   "stars": 15914,
+   "weekly_stars": 472.0,
    "growth_method": "estimate",
    "pushed_days_ago": 4,
-   "created_days_ago": 235,
+   "created_days_ago": 236,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -7023,67 +7089,6 @@
    }
   },
   {
-   "repo": "tonhowtf/omniget",
-   "url": "https://github.com/tonhowtf/omniget",
-   "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, b",
-   "kind": "plugin",
-   "stacks": [
-    "rust"
-   ],
-   "categories": [
-    "mcp",
-    "memory"
-   ],
-   "skills": [],
-   "plugins": [
-    "omniget"
-   ],
-   "commands": [
-    "connect",
-    "doctor",
-    "fetch",
-    "research",
-    "setup",
-    "transcribe"
-   ],
-   "stars": 14983,
-   "weekly_stars": 340.5,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 308,
-   "license": "GPL-3.0",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add tonhowtf/omniget",
-    "/plugin install omniget@omniget"
-   ],
-   "score": 36.68,
-   "_info": {
-    "skills": [],
-    "plugins": [
-     "omniget"
-    ],
-    "commands": [
-     "connect",
-     "doctor",
-     "fetch",
-     "research",
-     "setup",
-     "transcribe"
-    ],
-    "marketplace": "omniget",
-    "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "doorlessai/stickman-video-director",
    "url": "https://github.com/doorlessai/stickman-video-director",
    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
@@ -7095,11 +7100,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 12194,
-   "weekly_stars": 632.3,
+   "stars": 12348,
+   "weekly_stars": 635.6,
    "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 135,
+   "pushed_days_ago": 0,
+   "created_days_ago": 136,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -7111,7 +7116,7 @@
    "install": [
     "npx skills add doorlessai/stickman-video-director"
    ],
-   "score": 36.61,
+   "score": 36.72,
    "_info": {
     "skills": [
      "directing-stickman-videos"
@@ -7150,11 +7155,11 @@
     "100x-engineer"
    ],
    "commands": [],
-   "stars": 7545,
-   "weekly_stars": 2296.3,
+   "stars": 7695,
+   "weekly_stars": 2244.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 23,
+   "created_days_ago": 24,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -7167,7 +7172,7 @@
     "/plugin marketplace add DeadInternetStudios/100x-engineer-skill",
     "/plugin install 100x-engineer@100x-engineer-skill"
    ],
-   "score": 36.53,
+   "score": 36.56,
    "_info": {
     "skills": [
      "100x",
@@ -7197,6 +7202,66 @@
    }
   },
   {
+   "repo": "EL4CTEO/fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything",
+   "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plug",
+   "kind": "plugin",
+   "stacks": [
+    "python",
+    "typescript",
+    "javascript",
+    "rust"
+   ],
+   "categories": [
+    "mcp",
+    "memory"
+   ],
+   "skills": [
+    "fast-anything",
+    "fast-optimize",
+    "fast-port",
+    "fast-verify"
+   ],
+   "plugins": [
+    "fast-anything"
+   ],
+   "commands": [],
+   "stars": 7801,
+   "weekly_stars": 2100.3,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 26,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": true
+   },
+   "install": [
+    "/plugin marketplace add EL4CTEO/fast-anything",
+    "/plugin install fast-anything@fast-anything"
+   ],
+   "score": 36.54,
+   "_info": {
+    "skills": [
+     "fast-anything",
+     "fast-optimize",
+     "fast-port",
+     "fast-verify"
+    ],
+    "plugins": [
+     "fast-anything"
+    ],
+    "commands": [],
+    "marketplace": "fast-anything",
+    "has_hooks": false,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "rehan-remade/universal-modder",
    "url": "https://github.com/rehan-remade/universal-modder",
    "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
@@ -7222,8 +7287,8 @@
     "universal-modder"
    ],
    "commands": [],
-   "stars": 10212,
-   "weekly_stars": 916.5,
+   "stars": 10222,
+   "weekly_stars": 917.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
    "created_days_ago": 78,
@@ -7267,6 +7332,60 @@
    }
   },
   {
+   "repo": "eigent-ai/eigent",
+   "url": "https://github.com/eigent-ai/eigent",
+   "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "workflow",
+    "security"
+   ],
+   "skills": [
+    "docx",
+    "pdf",
+    "pptx",
+    "skill-creator",
+    "skill-security-auditor",
+    "xlsx"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 16028,
+   "weekly_stars": 221.7,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 506,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add eigent-ai/eigent --skill <docx|pdf|pptx|skill-creator|skill-security-auditor>"
+   ],
+   "score": 36.45,
+   "_info": {
+    "skills": [
+     "docx",
+     "pdf",
+     "pptx",
+     "skill-creator",
+     "skill-security-auditor",
+     "xlsx"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "yusufkaraaslan/Skill_Seekers",
    "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
    "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
@@ -7296,11 +7415,11 @@
     "install-skill",
     "sync-config"
    ],
-   "stars": 15520,
-   "weekly_stars": 255.6,
+   "stars": 15524,
+   "weekly_stars": 255.1,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 425,
+   "pushed_days_ago": 1,
+   "created_days_ago": 426,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -7312,7 +7431,7 @@
    "install": [
     "npx skills add yusufkaraaslan/Skill_Seekers --skill <chat|chat_empty|chat_single|chat_topics|epub>"
    ],
-   "score": 36.5,
+   "score": 36.43,
    "_info": {
     "skills": [
      "chat",
@@ -7382,11 +7501,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 7072,
-   "weekly_stars": 2357.3,
+   "stars": 7152,
+   "weekly_stars": 2275.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 21,
+   "created_days_ago": 22,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -7479,11 +7598,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 11819,
-   "weekly_stars": 498.4,
+   "stars": 11826,
+   "weekly_stars": 495.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 166,
+   "created_days_ago": 167,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -7495,7 +7614,7 @@
    "install": [
     "npx skills add trailhq/Trail-Code --skill <graft|rotate-pages|ship-docs|trail>"
    ],
-   "score": 36.35,
+   "score": 36.34,
    "_info": {
     "skills": [
      "graft",
@@ -7540,11 +7659,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 11276,
-   "weekly_stars": 537.0,
+   "stars": 11296,
+   "weekly_stars": 534.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 147,
+   "created_days_ago": 148,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -7637,11 +7756,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 11826,
-   "weekly_stars": 440.3,
+   "stars": 11843,
+   "weekly_stars": 438.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 188,
+   "created_days_ago": 189,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -7755,11 +7874,11 @@
     "rea-seo"
    ],
    "commands": [],
-   "stars": 11012,
-   "weekly_stars": 500.5,
+   "stars": 11049,
+   "weekly_stars": 499.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 154,
+   "created_days_ago": 155,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -7776,7 +7895,7 @@
     "/plugin install follower-analysis@treg",
     "/plugin install jev-memory@treg"
    ],
-   "score": 36.14,
+   "score": 36.15,
    "_info": {
     "skills": [
      "add-oauth-provider",
@@ -7844,11 +7963,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 10831,
-   "weekly_stars": 519.3,
+   "stars": 10908,
+   "weekly_stars": 519.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 146,
+   "created_days_ago": 147,
    "license": "GPL-3.0",
    "official": false,
    "risk": {
@@ -7860,7 +7979,7 @@
    "install": [
     "npx skills add DeanChensj/jiangshan-map"
    ],
-   "score": 36.13,
+   "score": 36.15,
    "_info": {
     "skills": [
      "jiangshan-atlas"
@@ -7888,11 +8007,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 14681,
-   "weekly_stars": 203.1,
+   "stars": 14683,
+   "weekly_stars": 202.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 506,
+   "created_days_ago": 507,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -7918,24 +8037,27 @@
    }
   },
   {
-   "repo": "BigBodyCobain/Shadowbroker",
-   "url": "https://github.com/BigBodyCobain/Shadowbroker",
-   "description": "Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and spy satellites, to seismic events in one unified interface. Hook an AI agent up to",
-   "kind": "skill",
+   "repo": "getagentseal/codeburn",
+   "url": "https://github.com/getagentseal/codeburn",
+   "description": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+   "kind": "plugin",
    "stacks": [],
-   "categories": [],
-   "skills": [
-    "shadowbroker",
-    "shadowbroker-public"
+   "categories": [
+    "frontend"
    ],
-   "plugins": [],
+   "skills": [
+    "cost"
+   ],
+   "plugins": [
+    "codeburn"
+   ],
    "commands": [],
-   "stars": 11964,
-   "weekly_stars": 291.8,
+   "stars": 12133,
+   "weekly_stars": 342.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 287,
-   "license": "AGPL-3.0",
+   "created_days_ago": 248,
+   "license": "MIT",
    "official": false,
    "risk": {
     "hooks": true,
@@ -7944,19 +8066,21 @@
     "new_repo": false
    },
    "install": [
-    "npx skills add BigBodyCobain/Shadowbroker --skill <shadowbroker|shadowbroker-public>"
+    "/plugin marketplace add getagentseal/codeburn",
+    "/plugin install codeburn@codeburn"
    ],
-   "score": 35.85,
+   "score": 36.05,
    "_info": {
     "skills": [
-     "shadowbroker",
-     "shadowbroker-public"
+     "cost"
     ],
-    "plugins": [],
+    "plugins": [
+     "codeburn"
+    ],
     "commands": [],
-    "marketplace": null,
+    "marketplace": "codeburn",
     "has_hooks": true,
-    "has_mcp": false,
+    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -7978,11 +8102,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 21839,
+   "stars": 21842,
    "weekly_stars": 42.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 3582,
+   "created_days_ago": 3583,
    "license": "EPL-2.0",
    "official": false,
    "risk": {
@@ -8011,7 +8135,7 @@
   {
    "repo": "Jeffallan/claude-skills",
    "url": "https://github.com/Jeffallan/claude-skills",
-   "description": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+   "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
    "kind": "plugin",
    "stacks": [
     "java",
@@ -8066,15 +8190,15 @@
     "review",
     "status"
    ],
-   "stars": 12729,
-   "weekly_stars": 211.1,
+   "stars": 12739,
+   "weekly_stars": 210.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 422,
+   "created_days_ago": 423,
    "license": "MIT",
    "official": false,
    "risk": {
-    "hooks": true,
+    "hooks": false,
     "scripts": true,
     "no_license": false,
     "new_repo": false
@@ -8154,7 +8278,7 @@
      "triage"
     ],
     "marketplace": "fullstack-dev-skills",
-    "has_hooks": true,
+    "has_hooks": false,
     "has_mcp": true,
     "has_scripts": true
    }
@@ -8171,10 +8295,10 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 8823,
-   "weekly_stars": 857.8,
+   "stars": 8856,
+   "weekly_stars": 861.0,
    "growth_method": "estimate",
-   "pushed_days_ago": 5,
+   "pushed_days_ago": 6,
    "created_days_ago": 72,
    "license": "MIT",
    "official": false,
@@ -8187,7 +8311,7 @@
    "install": [
     "npx skills add alchaincyf/huashu-art-motion"
    ],
-   "score": 35.7,
+   "score": 35.66,
    "_info": {
     "skills": [
      "huashu-art-motion"
@@ -8225,11 +8349,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 9118,
-   "weekly_stars": 510.6,
+   "stars": 9175,
+   "weekly_stars": 509.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 125,
+   "created_days_ago": 126,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8241,7 +8365,7 @@
    "install": [
     "npx skills add ccch1mneyyy/dsh-TUI --skill <audit|bug|dsh-tui-guide|pr|pr-comments>"
    ],
-   "score": 35.59,
+   "score": 35.61,
    "_info": {
     "skills": [
      "audit",
@@ -8267,60 +8391,69 @@
    "url": "https://github.com/anbeime/skill",
    "description": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curate",
    "kind": "skill",
-   "stacks": [
-    "unity"
-   ],
+   "stacks": [],
    "categories": [
     "workflow",
     "review",
+    "testing",
     "frontend",
     "security"
    ],
    "skills": [
+    "3d-asset-generation",
+    "3d-cad",
     "_template",
+    "acestep",
     "agent-team",
     "agentkit-multimedia-shopping",
+    "agents",
+    "ai-video-gen",
     "anatomy",
-    "ancient-rap-battle",
-    "antinet-doc-parse",
-    "antinet-four-color-cards",
-    "antinet-provenance",
-    "antinet-security-scan",
-    "anything2explainer"
+    "ancient-rap-battle"
    ],
    "plugins": [],
    "commands": [
-    "doctor",
-    "export-diagram",
-    "import-drawio",
-    "import-excalidraw",
-    "import-mermaid",
-    "profile"
+    "animated-drawing",
+    "backlot",
+    "caveman",
+    "caveman-commit",
+    "caveman-compress",
+    "caveman-help",
+    "caveman-init",
+    "caveman-review",
+    "caveman-stats",
+    "cli-anything"
    ],
-   "stars": 10507,
+   "stars": 10538,
    "weekly_stars": 232.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 317,
+   "created_days_ago": 318,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
-    "hooks": false,
+    "hooks": true,
     "scripts": true,
     "no_license": false,
     "new_repo": false
    },
    "install": [
-    "npx skills add anbeime/skill --skill <_template|agent-team|agentkit-multimedia-shopping|anatomy|ancient-rap-battle>"
+    "npx skills add anbeime/skill --skill <3d-asset-generation|3d-cad|_template|acestep|agent-team>"
    ],
-   "score": 35.23,
+   "score": 35.24,
    "_info": {
     "skills": [
+     "3d-asset-generation",
+     "3d-cad",
      "_template",
+     "acestep",
      "agent-team",
      "agentkit-multimedia-shopping",
+     "agents",
+     "ai-video-gen",
      "anatomy",
      "ancient-rap-battle",
+     "andrej-karpathy-perspective",
      "antinet-doc-parse",
      "antinet-four-color-cards",
      "antinet-provenance",
@@ -8330,52 +8463,115 @@
      "article-cover-designer",
      "article-illustration-planner",
      "article-illustrator",
+     "atlas-cloud",
      "atutun-xhs-cover",
+     "avatar-video",
      "awesome-jev",
+     "azure-speech-to-text",
+     "azure-text-to-speech",
      "baoyu-format-markdown",
      "baoyu-post-to-wechat",
      "baoyu-post-to-x",
      "baoyu-url-to-markdown",
+     "beautiful-mermaid",
      "bedtime-story",
-     "chrome-automation",
-     "community-share",
-     "companion-simple",
-     "companion-skill",
-     "content-creation-publisher",
-     "content-research-writer",
-     "contract-review",
-     "convert-documents-to-markdown",
-     "couple-photo-orchestrator",
-     "custom-asset-manager",
-     "cy-carousel-skill",
-     "data-flow-skill",
-     "data-storytelling",
-     "diagram-design",
-     "digital-avatar-shopping-video",
-     "doc-parse",
-     "dream-video-prompt-generator",
-     "ecommerce-copywriter",
-     "ecommerce-full-pipeline",
-     "ecommerce-video-marketing",
-     "email-concierge",
-     "expert-prompt-migrator",
-     "four-color-cards",
-     "frontend-design",
-     "gpt-image-2-prompt-engine",
-     "hairline",
-     "hairline-adopt",
-     "hairline-create",
-     "hairstyle"
+     "bfl-api",
+     "brainstorming",
+     "canvas-procedural-animation",
+     "cavecrew",
+     "caveman",
+     "caveman-commit",
+     "caveman-compress",
+     "caveman-discover",
+     "caveman-evidence-review",
+     "caveman-explore",
+     "caveman-help",
+     "caveman-learn",
+     "caveman-manage",
+     "caveman-optimize",
+     "caveman-review",
+     "caveman-setup",
+     "caveman-stats",
+     "character-animation-qa"
     ],
     "plugins": [],
     "commands": [
+     "animated-drawing",
+     "backlot",
+     "caveman",
+     "caveman-commit",
+     "caveman-compress",
+     "caveman-help",
+     "caveman-init",
+     "caveman-review",
+     "caveman-stats",
+     "cli-anything",
+     "cli-anything-list",
+     "cli-anything-refine",
+     "cli-anything-test",
+     "cli-anything-validate",
      "doctor",
      "export-diagram",
      "import-drawio",
      "import-excalidraw",
      "import-mermaid",
-     "profile"
+     "ink-art",
+     "list",
+     "megacave",
+     "profile",
+     "reel",
+     "refine",
+     "test",
+     "ultracave",
+     "validate"
     ],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "mutonby/openshorts",
+   "url": "https://github.com/mutonby/openshorts",
+   "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee",
+   "kind": "skill",
+   "stacks": [
+    "docker"
+   ],
+   "categories": [
+    "mcp"
+   ],
+   "skills": [
+    "get-started",
+    "openshorts"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 10652,
+   "weekly_stars": 205.4,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 363,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add mutonby/openshorts --skill <get-started|openshorts>"
+   ],
+   "score": 35.15,
+   "_info": {
+    "skills": [
+     "get-started",
+     "openshorts"
+    ],
+    "plugins": [],
+    "commands": [],
     "marketplace": null,
     "has_hooks": false,
     "has_mcp": true,
@@ -8414,11 +8610,11 @@
     "trading-skills-portfolio"
    ],
    "commands": [],
-   "stars": 11023,
-   "weekly_stars": 182.4,
+   "stars": 11053,
+   "weekly_stars": 182.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 423,
+   "created_days_ago": 424,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8534,11 +8730,11 @@
     "skill-creator",
     "skill-registry"
    ],
-   "stars": 10020,
-   "weekly_stars": 240.2,
+   "stars": 10034,
+   "weekly_stars": 239.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 292,
+   "created_days_ago": 293,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8550,7 +8746,7 @@
    "install": [
     "npx skills add Gentleman-Programming/gentle-ai --skill <branch-pr|chained-pr|cognitive-doc-design|comment-writer|gentle-ai-bench>"
    ],
-   "score": 35.12,
+   "score": 35.13,
    "_info": {
     "skills": [
      "branch-pr",
@@ -8584,102 +8780,6 @@
    }
   },
   {
-   "repo": "zenstory-ai/oh-story-claudecode",
-   "url": "https://github.com/zenstory-ai/oh-story-claudecode",
-   "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "review"
-   ],
-   "skills": [
-    "browser-cdp",
-    "story",
-    "story-cover",
-    "story-deslop",
-    "story-import",
-    "story-long-analyze",
-    "story-long-scan",
-    "story-long-write",
-    "story-publish",
-    "story-review"
-   ],
-   "plugins": [
-    "oh-story"
-   ],
-   "commands": [
-    "browser-cdp",
-    "story",
-    "story-cover",
-    "story-deslop",
-    "story-import",
-    "story-long-analyze",
-    "story-long-scan",
-    "story-long-write",
-    "story-publish",
-    "story-review"
-   ],
-   "stars": 9492,
-   "weekly_stars": 279.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 238,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add zenstory-ai/oh-story-claudecode",
-    "/plugin install oh-story@oh-story-skills"
-   ],
-   "score": 35.11,
-   "_info": {
-    "skills": [
-     "browser-cdp",
-     "story",
-     "story-cover",
-     "story-deslop",
-     "story-import",
-     "story-long-analyze",
-     "story-long-scan",
-     "story-long-write",
-     "story-publish",
-     "story-review",
-     "story-setup",
-     "story-short-analyze",
-     "story-short-scan",
-     "story-short-write"
-    ],
-    "plugins": [
-     "oh-story"
-    ],
-    "commands": [
-     "browser-cdp",
-     "story",
-     "story-cover",
-     "story-deslop",
-     "story-import",
-     "story-long-analyze",
-     "story-long-scan",
-     "story-long-write",
-     "story-publish",
-     "story-review",
-     "story-setup",
-     "story-short-analyze",
-     "story-short-scan",
-     "story-short-write"
-    ],
-    "marketplace": "oh-story-skills",
-    "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "JetBrains/thinkrail",
    "url": "https://github.com/JetBrains/thinkrail",
    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
@@ -8706,11 +8806,11 @@
    "commands": [
     "spec"
    ],
-   "stars": 8619,
-   "weekly_stars": 374.7,
+   "stars": 8622,
+   "weekly_stars": 372.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 161,
+   "created_days_ago": 162,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -8770,11 +8870,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 9292,
-   "weekly_stars": 287.8,
+   "stars": 9297,
+   "weekly_stars": 286.7,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 226,
+   "created_days_ago": 227,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8786,7 +8886,7 @@
    "install": [
     "npx skills add WenyuChiou/awesome-agentic-ai-zh"
    ],
-   "score": 35.08,
+   "score": 35.07,
    "_info": {
     "skills": [
      "tool-calling-tutor"
@@ -8796,6 +8896,102 @@
     "marketplace": null,
     "has_hooks": false,
     "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "zenstory-ai/oh-story-claudecode",
+   "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+   "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "review"
+   ],
+   "skills": [
+    "browser-cdp",
+    "story",
+    "story-cover",
+    "story-deslop",
+    "story-import",
+    "story-long-analyze",
+    "story-long-scan",
+    "story-long-write",
+    "story-publish",
+    "story-review"
+   ],
+   "plugins": [
+    "oh-story"
+   ],
+   "commands": [
+    "browser-cdp",
+    "story",
+    "story-cover",
+    "story-deslop",
+    "story-import",
+    "story-long-analyze",
+    "story-long-scan",
+    "story-long-write",
+    "story-publish",
+    "story-review"
+   ],
+   "stars": 9518,
+   "weekly_stars": 278.8,
+   "growth_method": "estimate",
+   "pushed_days_ago": 1,
+   "created_days_ago": 239,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add zenstory-ai/oh-story-claudecode",
+    "/plugin install oh-story@oh-story-skills"
+   ],
+   "score": 35.05,
+   "_info": {
+    "skills": [
+     "browser-cdp",
+     "story",
+     "story-cover",
+     "story-deslop",
+     "story-import",
+     "story-long-analyze",
+     "story-long-scan",
+     "story-long-write",
+     "story-publish",
+     "story-review",
+     "story-setup",
+     "story-short-analyze",
+     "story-short-scan",
+     "story-short-write"
+    ],
+    "plugins": [
+     "oh-story"
+    ],
+    "commands": [
+     "browser-cdp",
+     "story",
+     "story-cover",
+     "story-deslop",
+     "story-import",
+     "story-long-analyze",
+     "story-long-scan",
+     "story-long-write",
+     "story-publish",
+     "story-review",
+     "story-setup",
+     "story-short-analyze",
+     "story-short-scan",
+     "story-short-write"
+    ],
+    "marketplace": "oh-story-skills",
+    "has_hooks": true,
+    "has_mcp": false,
     "has_scripts": true
    }
   },
@@ -8816,11 +9012,11 @@
     "clean",
     "config"
    ],
-   "stars": 6997,
-   "weekly_stars": 653.1,
+   "stars": 7016,
+   "weekly_stars": 646.2,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 75,
+   "pushed_days_ago": 1,
+   "created_days_ago": 76,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8833,7 +9029,7 @@
     "/plugin marketplace add QingYunA/answer-me-with-html",
     "/plugin install answer-me-with-html@answer-me-with-html"
    ],
-   "score": 35.04,
+   "score": 34.98,
    "_info": {
     "skills": [
      "answer-me-with-html"
@@ -8867,11 +9063,11 @@
     "autoharness"
    ],
    "commands": [],
-   "stars": 8794,
-   "weekly_stars": 324.0,
+   "stars": 8836,
+   "weekly_stars": 323.8,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 190,
+   "pushed_days_ago": 1,
+   "created_days_ago": 191,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8884,7 +9080,7 @@
     "/plugin marketplace add tigerless-labs/autoharness",
     "/plugin install autoharness@autoharness"
    ],
-   "score": 35.03,
+   "score": 34.98,
    "_info": {
     "skills": [
      "learn"
@@ -8929,11 +9125,11 @@
     "blender-agent-skills"
    ],
    "commands": [],
-   "stars": 6574,
-   "weekly_stars": 730.4,
+   "stars": 6650,
+   "weekly_stars": 727.3,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 63,
+   "pushed_days_ago": 1,
+   "created_days_ago": 64,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -8946,7 +9142,7 @@
     "/plugin marketplace add EL4CTEO/blender-skills",
     "/plugin install blender-agent-skills@blender-agent-skills"
    ],
-   "score": 34.97,
+   "score": 34.93,
    "_info": {
     "skills": [
      "blender-addon-development",
@@ -8989,56 +9185,6 @@
    }
   },
   {
-   "repo": "revfactory/harness",
-   "url": "https://github.com/revfactory/harness",
-   "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "frontend"
-   ],
-   "skills": [
-    "evolve",
-    "harness"
-   ],
-   "plugins": [
-    "harness"
-   ],
-   "commands": [],
-   "stars": 9468,
-   "weekly_stars": 250.1,
-   "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 265,
-   "license": "Apache-2.0",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": false,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add revfactory/harness",
-    "/plugin install harness@harness-marketplace"
-   ],
-   "score": 34.93,
-   "_info": {
-    "skills": [
-     "evolve",
-     "harness"
-    ],
-    "plugins": [
-     "harness"
-    ],
-    "commands": [],
-    "marketplace": "harness-marketplace",
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": false
-   }
-  },
-  {
    "repo": "shinyobjectz/raea",
    "url": "https://github.com/shinyobjectz/raea",
    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
@@ -9070,11 +9216,11 @@
     "raea"
    ],
    "commands": [],
-   "stars": 6393,
-   "weekly_stars": 758.5,
+   "stars": 6415,
+   "weekly_stars": 748.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 59,
+   "created_days_ago": 60,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -9152,6 +9298,57 @@
    }
   },
   {
+   "repo": "mobile-next/mobile-mcp",
+   "url": "https://github.com/mobile-next/mobile-mcp",
+   "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
+   "kind": "plugin",
+   "stacks": [
+    "swift"
+   ],
+   "categories": [
+    "testing",
+    "mcp"
+   ],
+   "skills": [
+    "mobile-automation"
+   ],
+   "plugins": [
+    "mobile-mcp"
+   ],
+   "commands": [],
+   "stars": 11432,
+   "weekly_stars": 127.2,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 629,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add mobile-next/mobile-mcp",
+    "/plugin install mobile-mcp@mobile-mcp"
+   ],
+   "score": 34.89,
+   "_info": {
+    "skills": [
+     "mobile-automation"
+    ],
+    "plugins": [
+     "mobile-mcp"
+    ],
+    "commands": [],
+    "marketplace": "mobile-mcp",
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "mvschwarz/openrig",
    "url": "https://github.com/mvschwarz/openrig",
    "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
@@ -9181,11 +9378,11 @@
     "openrig"
    ],
    "commands": [],
-   "stars": 9110,
-   "weekly_stars": 246.2,
+   "stars": 9112,
+   "weekly_stars": 245.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 259,
+   "created_days_ago": 260,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -9216,6 +9413,7 @@
      "delegating-work",
      "developing-openrig",
      "development-team",
+     "digests",
      "dogfood",
      "exec-summary",
      "extra",
@@ -9249,8 +9447,7 @@
      "running-a-service",
      "seat-continuity-and-handover",
      "session-compaction-and-restore",
-     "session-source-fork",
-     "software-for-agents"
+     "session-source-fork"
     ],
     "plugins": [
      "openrig"
@@ -9260,6 +9457,56 @@
     "has_hooks": true,
     "has_mcp": true,
     "has_scripts": true
+   }
+  },
+  {
+   "repo": "revfactory/harness",
+   "url": "https://github.com/revfactory/harness",
+   "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "frontend"
+   ],
+   "skills": [
+    "evolve",
+    "harness"
+   ],
+   "plugins": [
+    "harness"
+   ],
+   "commands": [],
+   "stars": 9471,
+   "weekly_stars": 249.2,
+   "growth_method": "estimate",
+   "pushed_days_ago": 2,
+   "created_days_ago": 266,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": false,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add revfactory/harness",
+    "/plugin install harness@harness-marketplace"
+   ],
+   "score": 34.86,
+   "_info": {
+    "skills": [
+     "evolve",
+     "harness"
+    ],
+    "plugins": [
+     "harness"
+    ],
+    "commands": [],
+    "marketplace": "harness-marketplace",
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": false
    }
   },
   {
@@ -9293,11 +9540,11 @@
     "openapi-to-mcp"
    ],
    "commands": [],
-   "stars": 11081,
-   "weekly_stars": 123.5,
+   "stars": 11079,
+   "weekly_stars": 123.3,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 628,
+   "created_days_ago": 629,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -9366,11 +9613,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 7975,
-   "weekly_stars": 273.7,
+   "stars": 8146,
+   "weekly_stars": 278.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 204,
+   "created_days_ago": 205,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -9382,7 +9629,7 @@
    "install": [
     "npx skills add backnotprop/pstack --skill <architect|arena|automate-me|benchmark-checklist|blast-radius>"
    ],
-   "score": 34.57,
+   "score": 34.65,
    "_info": {
     "skills": [
      "architect",
@@ -9445,62 +9692,51 @@
    }
   },
   {
-   "repo": "Arekejoker/qwen21-nsfw-pose-skill",
-   "url": "https://github.com/Arekejoker/qwen21-nsfw-pose-skill",
-   "description": "Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 288 组在线姿势参考 + 12 库角色参考（5,703 条，按需下载）",
-   "kind": "skill",
+   "repo": "repowise-dev/repowise",
+   "url": "https://github.com/repowise-dev/repowise",
+   "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+   "kind": "plugin",
    "stacks": [],
-   "categories": [],
+   "categories": [
+    "review",
+    "testing",
+    "docs",
+    "security",
+    "mcp",
+    "memory"
+   ],
    "skills": [
-    "qwen21-nsfw-pose-skill"
+    "architectural-decisions",
+    "change-review",
+    "code-health",
+    "codebase-exploration",
+    "codebase-questions",
+    "dead-code-cleanup",
+    "pre-modification",
+    "pre-modification-check",
+    "settings"
    ],
-   "plugins": [],
-   "commands": [],
-   "stars": 5842,
-   "weekly_stars": 629.1,
+   "plugins": [
+    "repowise"
+   ],
+   "commands": [
+    "ask",
+    "context",
+    "coverage",
+    "dead-code",
+    "decision",
+    "doctor",
+    "export",
+    "health",
+    "impacted-tests",
+    "init"
+   ],
+   "stars": 8637,
+   "weekly_stars": 224.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 65,
-   "license": "Apache-2.0",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Arekejoker/qwen21-nsfw-pose-skill"
-   ],
-   "score": 34.46,
-   "_info": {
-    "skills": [
-     "qwen21-nsfw-pose-skill"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "truefoundry/trueforge",
-   "url": "https://github.com/truefoundry/trueforge",
-   "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
-   "kind": "mcp",
-   "stacks": [],
-   "categories": [],
-   "skills": [],
-   "plugins": [],
-   "commands": [],
-   "stars": 6971,
-   "weekly_stars": 334.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 146,
-   "license": "MIT",
+   "created_days_ago": 269,
+   "license": "AGPL-3.0",
    "official": false,
    "risk": {
     "hooks": true,
@@ -9509,37 +9745,87 @@
     "new_repo": false
    },
    "install": [
-    "# MCP 서버: README 설치법 확인 https://github.com/truefoundry/trueforge"
+    "/plugin marketplace add repowise-dev/repowise",
+    "/plugin install repowise@repowise"
    ],
-   "score": 34.36,
+   "score": 34.61,
    "_info": {
-    "skills": [],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
+    "skills": [
+     "architectural-decisions",
+     "change-review",
+     "code-health",
+     "codebase-exploration",
+     "codebase-questions",
+     "dead-code-cleanup",
+     "pre-modification",
+     "pre-modification-check",
+     "settings"
+    ],
+    "plugins": [
+     "repowise"
+    ],
+    "commands": [
+     "ask",
+     "context",
+     "coverage",
+     "dead-code",
+     "decision",
+     "doctor",
+     "export",
+     "health",
+     "impacted-tests",
+     "init",
+     "reindex",
+     "risk",
+     "search",
+     "security",
+     "status",
+     "symbol",
+     "update",
+     "why"
+    ],
+    "marketplace": "repowise",
     "has_hooks": true,
     "has_mcp": true,
     "has_scripts": true
    }
   },
   {
-   "repo": "xingkongliang/skills-manager",
-   "url": "https://github.com/xingkongliang/skills-manager",
-   "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+   "repo": "maximhq/bifrost",
+   "url": "https://github.com/maximhq/bifrost",
+   "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, v",
    "kind": "skill",
-   "stacks": [],
-   "categories": [],
+   "stacks": [
+    "docker"
+   ],
+   "categories": [
+    "review",
+    "testing",
+    "docs",
+    "security",
+    "mcp",
+    "memory"
+   ],
    "skills": [
-    "manage-skills"
+    "add-pricing-field",
+    "api-validator",
+    "changelog-writer",
+    "docs-writer",
+    "e2e-test",
+    "harness-test-writer",
+    "helm-update",
+    "investigate-issue",
+    "live-store",
+    "mcp-harness"
    ],
    "plugins": [],
    "commands": [],
-   "stars": 8144,
-   "weekly_stars": 196.6,
+   "stars": 10516,
+   "weekly_stars": 115.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 290,
-   "license": "MIT",
+   "created_days_ago": 638,
+   "license": "Apache-2.0",
    "official": false,
    "risk": {
     "hooks": true,
@@ -9548,106 +9834,36 @@
     "new_repo": false
    },
    "install": [
-    "npx skills add xingkongliang/skills-manager"
+    "npx skills add maximhq/bifrost --skill <add-pricing-field|api-validator|changelog-writer|docs-writer|e2e-test>"
    ],
-   "score": 34.3,
+   "score": 34.54,
    "_info": {
     "skills": [
-     "manage-skills"
+     "add-pricing-field",
+     "api-validator",
+     "changelog-writer",
+     "docs-writer",
+     "e2e-test",
+     "harness-test-writer",
+     "helm-update",
+     "investigate-issue",
+     "live-store",
+     "mcp-harness",
+     "release-checklist",
+     "resolve-pr-comments",
+     "resolve-pr-comments-stack",
+     "review-pr",
+     "routing-harness",
+     "security-audit",
+     "semantic-cache-wiring",
+     "split-commit-into-stack",
+     "stack-absorb"
     ],
     "plugins": [],
     "commands": [],
     "marketplace": null,
     "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "Tencent/LoopForge",
-   "url": "https://github.com/Tencent/LoopForge",
-   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "workflow",
-    "review",
-    "testing",
-    "frontend",
-    "mcp"
-   ],
-   "skills": [
-    "agent-observability",
-    "brainstorming",
-    "devflow",
-    "devflow-clarify-requirements",
-    "devflow-codex",
-    "knowledge-distillation",
-    "report-workflow-usage",
-    "tech-design",
-    "writing-plans"
-   ],
-   "plugins": [],
-   "commands": [
-    "abort-devflow",
-    "analyze-requirement",
-    "design-solution",
-    "develop-code",
-    "devflow",
-    "distill-knowledge",
-    "git-commit",
-    "git-prepare",
-    "resume-devflow",
-    "review-code"
-   ],
-   "stars": 6800,
-   "weekly_stars": 335.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 142,
-   "license": "NOASSERTION",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Tencent/LoopForge --skill <agent-observability|brainstorming|devflow|devflow-clarify-requirements|devflow-codex>"
-   ],
-   "score": 34.29,
-   "_info": {
-    "skills": [
-     "agent-observability",
-     "brainstorming",
-     "devflow",
-     "devflow-clarify-requirements",
-     "devflow-codex",
-     "knowledge-distillation",
-     "report-workflow-usage",
-     "tech-design",
-     "writing-plans"
-    ],
-    "plugins": [],
-    "commands": [
-     "abort-devflow",
-     "analyze-requirement",
-     "design-solution",
-     "develop-code",
-     "devflow",
-     "distill-knowledge",
-     "git-commit",
-     "git-prepare",
-     "resume-devflow",
-     "review-code",
-     "run-tests",
-     "start-devflow",
-     "status-devflow"
-    ],
-    "marketplace": null,
-    "has_hooks": true,
-    "has_mcp": false,
+    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -9678,10 +9894,10 @@
     "loopx"
    ],
    "stars": 6872,
-   "weekly_stars": 241.7,
+   "weekly_stars": 240.5,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 199,
+   "created_days_ago": 200,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -9693,7 +9909,7 @@
    "install": [
     "npx skills add loopx-project/loopx --skill <loopx-benchmark|loopx-change-quality|loopx-context-ask|loopx-context-tools|loopx-doc-registry>"
    ],
-   "score": 34.0,
+   "score": 33.99,
    "_info": {
     "skills": [
      "loopx-benchmark",
@@ -9724,6 +9940,212 @@
    }
   },
   {
+   "repo": "erkamyaman/unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+   "kind": "plugin",
+   "stacks": [
+    "react",
+    "swift",
+    "flutter"
+   ],
+   "categories": [
+    "frontend"
+   ],
+   "skills": [
+    "unslop-anything"
+   ],
+   "plugins": [
+    "unslop-anything"
+   ],
+   "commands": [],
+   "stars": 4516,
+   "weekly_stars": 831.9,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 38,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "/plugin marketplace add erkamyaman/unslop-anything",
+    "/plugin install unslop-anything@unslop-anything"
+   ],
+   "score": 33.97,
+   "_info": {
+    "skills": [
+     "unslop-anything"
+    ],
+    "plugins": [
+     "unslop-anything"
+    ],
+    "commands": [],
+    "marketplace": "unslop-anything",
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "rlaope/oh-my-hermes",
+   "url": "https://github.com/rlaope/oh-my-hermes",
+   "description": "⚚ The agentic coding framework built for hermes agent",
+   "kind": "skill",
+   "stacks": [],
+   "categories": [
+    "review",
+    "frontend",
+    "docs",
+    "security",
+    "devops",
+    "memory"
+   ],
+   "skills": [
+    "dag-ulw",
+    "model-onboarding",
+    "omh-accessibility-audit",
+    "omh-achievements",
+    "omh-adversarial-consensus",
+    "omh-agent-board",
+    "omh-agent-debug",
+    "omh-agent-evaluation",
+    "omh-agent-instructions",
+    "omh-agent-ops-review"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 6770,
+   "weekly_stars": 240.6,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 197,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add rlaope/oh-my-hermes --skill <dag-ulw|model-onboarding|omh-accessibility-audit|omh-achievements|omh-adversarial-consensus>"
+   ],
+   "score": 33.95,
+   "_info": {
+    "skills": [
+     "dag-ulw",
+     "model-onboarding",
+     "omh-accessibility-audit",
+     "omh-achievements",
+     "omh-adversarial-consensus",
+     "omh-agent-board",
+     "omh-agent-debug",
+     "omh-agent-evaluation",
+     "omh-agent-instructions",
+     "omh-agent-ops-review",
+     "omh-ai-job-search",
+     "omh-ai-slop-cleaner",
+     "omh-app-debugging",
+     "omh-app-work-intake",
+     "omh-apple-design",
+     "omh-application-threat-model",
+     "omh-apps",
+     "omh-ask",
+     "omh-automation-blueprint",
+     "omh-award-bar-score",
+     "omh-backend",
+     "omh-biomedical-evidence",
+     "omh-bot-template",
+     "omh-browser",
+     "omh-build-failure-triage",
+     "omh-buzz",
+     "omh-cancel",
+     "omh-capability-toggle",
+     "omh-code-review",
+     "omh-codebase-onboarding",
+     "omh-codebase-uml",
+     "omh-codegraph-refresh",
+     "omh-commit-pr-authoring",
+     "omh-content-operator",
+     "omh-context-budget-review",
+     "omh-cto-loop",
+     "omh-curriculum-design",
+     "omh-data-analysis",
+     "omh-data-pipelines",
+     "omh-data-share-review",
+     "omh-decide",
+     "omh-decision-prototype",
+     "omh-decision-recall",
+     "omh-deliverable-package",
+     "omh-deploy-and-monitor",
+     "omh-design-orchestration",
+     "omh-design-quality-gate",
+     "omh-docs",
+     "omh-doctor",
+     "omh-executor-runtime-readiness"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": true,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
+   "kind": "plugin",
+   "stacks": [],
+   "categories": [
+    "mcp"
+   ],
+   "skills": [
+    "explainer-video"
+   ],
+   "plugins": [
+    "explainer-video"
+   ],
+   "commands": [],
+   "stars": 3281,
+   "weekly_stars": 2087.9,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 11,
+   "license": "MIT",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": true
+   },
+   "install": [
+    "/plugin marketplace add doorlessai/explainer-video",
+    "/plugin install explainer-video@kaomei-explainer-video"
+   ],
+   "score": 33.93,
+   "_info": {
+    "skills": [
+     "explainer-video"
+    ],
+    "plugins": [
+     "explainer-video"
+    ],
+    "commands": [],
+    "marketplace": "kaomei-explainer-video",
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
    "repo": "zheznanohana/nekodrop",
    "url": "https://github.com/zheznanohana/nekodrop",
    "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek",
@@ -9739,11 +10161,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 4156,
-   "weekly_stars": 969.7,
+   "stars": 4225,
+   "weekly_stars": 954.0,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 30,
+   "created_days_ago": 31,
    "license": "GPL-2.0",
    "official": false,
    "risk": {
@@ -9755,12 +10177,122 @@
    "install": [
     "npx skills add zheznanohana/nekodrop --skill <add-wifi-card|create-theme|fix-nekodrop>"
    ],
-   "score": 33.88,
+   "score": 33.91,
    "_info": {
     "skills": [
      "add-wifi-card",
      "create-theme",
      "fix-nekodrop"
+    ],
+    "plugins": [],
+    "commands": [],
+    "marketplace": null,
+    "has_hooks": false,
+    "has_mcp": false,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "GetStream/Agents",
+   "url": "https://github.com/GetStream/Agents",
+   "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. So",
+   "kind": "skill",
+   "stacks": [
+    "kotlin",
+    "flutter"
+   ],
+   "categories": [
+    "review",
+    "testing",
+    "frontend",
+    "docs",
+    "security",
+    "devops",
+    "memory"
+   ],
+   "skills": [
+    "accelerate-sales-engineer",
+    "add-connector",
+    "agents-insights-report",
+    "check_prices",
+    "cli",
+    "commit",
+    "connectors",
+    "dashboard",
+    "decision_model",
+    "deploy"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 8248,
+   "weekly_stars": 117.1,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 493,
+   "license": "Apache-2.0",
+   "official": false,
+   "risk": {
+    "hooks": false,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add GetStream/Agents --skill <accelerate-sales-engineer|add-connector|agents-insights-report|check_prices|cli>"
+   ],
+   "score": 33.83,
+   "_info": {
+    "skills": [
+     "accelerate-sales-engineer",
+     "add-connector",
+     "agents-insights-report",
+     "check_prices",
+     "cli",
+     "commit",
+     "connectors",
+     "dashboard",
+     "decision_model",
+     "deploy",
+     "docs",
+     "generative-ui",
+     "go",
+     "go-testing",
+     "good_morning",
+     "happy-monday",
+     "integrate_new_models",
+     "llm-interface",
+     "loop_performance_bench",
+     "migrate-to-accelerate",
+     "new_models",
+     "pagination",
+     "parallel-agents",
+     "performance_benchmark",
+     "phonecheck",
+     "pr",
+     "pr-review",
+     "pricing",
+     "prospect-competitor-research",
+     "provider_audit",
+     "query",
+     "refresh_model_stats",
+     "release",
+     "router-detection",
+     "router-interface",
+     "router-llm",
+     "router-search",
+     "router-sts",
+     "router-stt",
+     "router-tts",
+     "scheduled-tasks",
+     "sdk",
+     "sdk-dart",
+     "sdk-kotlin",
+     "security",
+     "stt",
+     "telnyx",
+     "tts",
+     "typesafe-ai",
+     "vgpu"
     ],
     "plugins": [],
     "commands": [],
@@ -9784,11 +10316,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 10909,
-   "weekly_stars": 299.5,
+   "stars": 10910,
+   "weekly_stars": 298.3,
    "growth_method": "estimate",
-   "pushed_days_ago": 64,
-   "created_days_ago": 255,
+   "pushed_days_ago": 65,
+   "created_days_ago": 256,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -9800,7 +10332,7 @@
    "install": [
     "npx skills add alchaincyf/zhangxuefeng-skill"
    ],
-   "score": 33.83,
+   "score": 33.82,
    "_info": {
     "skills": [
      "zhangxuefeng-skill"
@@ -9811,58 +10343,6 @@
     "has_hooks": false,
     "has_mcp": false,
     "has_scripts": false
-   }
-  },
-  {
-   "repo": "erkamyaman/unslop-anything",
-   "url": "https://github.com/erkamyaman/unslop-anything",
-   "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "kind": "plugin",
-   "stacks": [
-    "react",
-    "swift",
-    "flutter"
-   ],
-   "categories": [
-    "frontend"
-   ],
-   "skills": [
-    "unslop-anything"
-   ],
-   "plugins": [
-    "unslop-anything"
-   ],
-   "commands": [],
-   "stars": 4251,
-   "weekly_stars": 804.2,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 37,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add erkamyaman/unslop-anything",
-    "/plugin install unslop-anything@unslop-anything"
-   ],
-   "score": 33.76,
-   "_info": {
-    "skills": [
-     "unslop-anything"
-    ],
-    "plugins": [
-     "unslop-anything"
-    ],
-    "commands": [],
-    "marketplace": "unslop-anything",
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
    }
   },
   {
@@ -9879,11 +10359,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 7336,
-   "weekly_stars": 207.9,
+   "stars": 7352,
+   "weekly_stars": 207.5,
    "growth_method": "estimate",
-   "pushed_days_ago": 5,
-   "created_days_ago": 247,
+   "pushed_days_ago": 6,
+   "created_days_ago": 248,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -9895,7 +10375,7 @@
    "install": [
     "npx skills add alchaincyf/darwin-skill"
    ],
-   "score": 33.74,
+   "score": 33.69,
    "_info": {
     "skills": [
      "darwin-skill"
@@ -9931,11 +10411,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 5885,
-   "weekly_stars": 269.2,
+   "stars": 5927,
+   "weekly_stars": 269.4,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 153,
+   "pushed_days_ago": 1,
+   "created_days_ago": 154,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -9947,7 +10427,7 @@
    "install": [
     "npx skills add zenstory-ai/drama-skills --skill <short-drama|short-drama-assets|short-drama-breakdown|short-drama-develop|short-drama-edit>"
    ],
-   "score": 33.64,
+   "score": 33.6,
    "_info": {
     "skills": [
      "short-drama",
@@ -9963,168 +10443,6 @@
      "short-drama-storyboard",
      "short-drama-video-prompts",
      "short-drama-write"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "sergebulaev/linkedin-skills",
-   "url": "https://github.com/sergebulaev/linkedin-skills",
-   "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your ",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [],
-   "skills": [
-    "linkedin-comment-drafter",
-    "linkedin-content-planner",
-    "linkedin-employee-advocacy",
-    "linkedin-engager-analytics",
-    "linkedin-hook-extractor",
-    "linkedin-humanizer",
-    "linkedin-interviewer",
-    "linkedin-post-writer",
-    "linkedin-profile-optimizer",
-    "linkedin-reply-handler"
-   ],
-   "plugins": [
-    "linkedin-skills"
-   ],
-   "commands": [],
-   "stars": 6647,
-   "weekly_stars": 189.1,
-   "growth_method": "estimate",
-   "pushed_days_ago": 1,
-   "created_days_ago": 246,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add sergebulaev/linkedin-skills",
-    "/plugin install linkedin-skills@linkedin-skills"
-   ],
-   "score": 33.59,
-   "_info": {
-    "skills": [
-     "linkedin-comment-drafter",
-     "linkedin-content-planner",
-     "linkedin-employee-advocacy",
-     "linkedin-engager-analytics",
-     "linkedin-hook-extractor",
-     "linkedin-humanizer",
-     "linkedin-interviewer",
-     "linkedin-post-writer",
-     "linkedin-profile-optimizer",
-     "linkedin-reply-handler",
-     "linkedin-repurposer",
-     "linkedin-skills",
-     "linkedin-thread-monitor"
-    ],
-    "plugins": [
-     "linkedin-skills"
-    ],
-    "commands": [],
-    "marketplace": "linkedin-skills",
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "doorlessai/explainer-video",
-   "url": "https://github.com/doorlessai/explainer-video",
-   "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "mcp"
-   ],
-   "skills": [
-    "explainer-video"
-   ],
-   "plugins": [
-    "explainer-video"
-   ],
-   "commands": [],
-   "stars": 2839,
-   "weekly_stars": 1987.3,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 10,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": true
-   },
-   "install": [
-    "/plugin marketplace add doorlessai/explainer-video",
-    "/plugin install explainer-video@kaomei-explainer-video"
-   ],
-   "score": 33.45,
-   "_info": {
-    "skills": [
-     "explainer-video"
-    ],
-    "plugins": [
-     "explainer-video"
-    ],
-    "commands": [],
-    "marketplace": "kaomei-explainer-video",
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "oil-oil/oil-ui",
-   "url": "https://github.com/oil-oil/oil-ui",
-   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "frontend"
-   ],
-   "skills": [
-    "oil-motion-effect",
-    "oil-ui",
-    "oil-ux"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 4672,
-   "weekly_stars": 419.3,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 78,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add oil-oil/oil-ui --skill <oil-motion-effect|oil-ui|oil-ux>"
-   ],
-   "score": 33.39,
-   "_info": {
-    "skills": [
-     "oil-motion-effect",
-     "oil-ui",
-     "oil-ux"
     ],
     "plugins": [],
     "commands": [],
@@ -10173,11 +10491,11 @@
     "dotnet-template-engine"
    ],
    "commands": [],
-   "stars": 6574,
-   "weekly_stars": 145.6,
+   "stars": 6584,
+   "weekly_stars": 145.4,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 316,
+   "created_days_ago": 317,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -10237,8 +10555,6 @@
      "dump-collect",
      "eliminate-redundant-restores",
      "eval-performance",
-     "exp-mock-usage-analysis",
-     "exp-test-maintainability",
      "extension-points",
      "fetch-and-send-data",
      "find-repeated-work-within-one-build",
@@ -10246,7 +10562,9 @@
      "including-generated-files",
      "incremental-build",
      "item-management",
-     "maui-app-lifecycle"
+     "maui-app-lifecycle",
+     "maui-collectionview",
+     "maui-data-binding"
     ],
     "plugins": [
      "dotnet",
@@ -10274,65 +10592,49 @@
    }
   },
   {
-   "repo": "sandbox-quantum/switch",
-   "url": "https://github.com/sandbox-quantum/switch",
-   "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to G",
+   "repo": "oil-oil/oil-ui",
+   "url": "https://github.com/oil-oil/oil-ui",
+   "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
    "kind": "skill",
    "stacks": [],
    "categories": [
-    "testing",
-    "mcp"
+    "frontend"
    ],
    "skills": [
-    "drive-file",
-    "skill",
-    "switch-buddy",
-    "switch-buddy-channels",
-    "switch-buddy-connectors",
-    "switch-buddy-console",
-    "switch-buddy-first-agent",
-    "switch-buddy-hosting",
-    "switch-buddy-onboarding",
-    "switch-skill"
+    "oil-motion-effect",
+    "oil-ui",
+    "oil-ux"
    ],
    "plugins": [],
    "commands": [],
-   "stars": 5407,
-   "weekly_stars": 247.4,
+   "stars": 4700,
+   "weekly_stars": 416.5,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 153,
-   "license": "NOASSERTION",
+   "pushed_days_ago": 1,
+   "created_days_ago": 79,
+   "license": "MIT",
    "official": false,
    "risk": {
-    "hooks": true,
+    "hooks": false,
     "scripts": true,
     "no_license": false,
     "new_repo": false
    },
    "install": [
-    "npx skills add sandbox-quantum/switch --skill <drive-file|skill|switch-buddy|switch-buddy-channels|switch-buddy-connectors>"
+    "npx skills add oil-oil/oil-ui --skill <oil-motion-effect|oil-ui|oil-ux>"
    ],
-   "score": 33.3,
+   "score": 33.34,
    "_info": {
     "skills": [
-     "drive-file",
-     "skill",
-     "switch-buddy",
-     "switch-buddy-channels",
-     "switch-buddy-connectors",
-     "switch-buddy-console",
-     "switch-buddy-first-agent",
-     "switch-buddy-hosting",
-     "switch-buddy-onboarding",
-     "switch-skill",
-     "testing"
+     "oil-motion-effect",
+     "oil-ui",
+     "oil-ux"
     ],
     "plugins": [],
     "commands": [],
     "marketplace": null,
-    "has_hooks": true,
-    "has_mcp": true,
+    "has_hooks": false,
+    "has_mcp": false,
     "has_scripts": true
    }
   },
@@ -10380,11 +10682,11 @@
     "pr-handle",
     "validate"
    ],
-   "stars": 5129,
-   "weekly_stars": 284.9,
+   "stars": 5149,
+   "weekly_stars": 283.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 126,
+   "created_days_ago": 127,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -10401,7 +10703,7 @@
     "/plugin install 04.-game-art-and-3d@scenario-skills",
     "/plugin install 05.-video-and-audio@scenario-skills"
    ],
-   "score": 33.28,
+   "score": 33.29,
    "_info": {
     "skills": [
      "pr-handle-comments",
@@ -10508,11 +10810,11 @@
     "terminal-browser"
    ],
    "commands": [],
-   "stars": 5417,
-   "weekly_stars": 232.6,
+   "stars": 5434,
+   "weekly_stars": 231.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 163,
+   "created_days_ago": 164,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -10535,111 +10837,6 @@
     ],
     "commands": [],
     "marketplace": "terminal-browser",
-    "has_hooks": true,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "Minglink/dsh-infinite-gen-5",
-   "url": "https://github.com/Minglink/dsh-infinite-gen-5",
-   "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [
-    "security",
-    "mcp"
-   ],
-   "skills": [
-    "ig5",
-    "ig5-crypto",
-    "ig5-debug-live",
-    "ig5-deep-dive",
-    "ig5-diff",
-    "ig5-patch-and-sign",
-    "ig5-protocol",
-    "ig5-reverse-agent",
-    "ig5-triage"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 5041,
-   "weekly_stars": 286.9,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 123,
-   "license": "NOASSERTION",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Minglink/dsh-infinite-gen-5 --skill <ig5|ig5-crypto|ig5-debug-live|ig5-deep-dive|ig5-diff>"
-   ],
-   "score": 33.24,
-   "_info": {
-    "skills": [
-     "ig5",
-     "ig5-crypto",
-     "ig5-debug-live",
-     "ig5-deep-dive",
-     "ig5-diff",
-     "ig5-patch-and-sign",
-     "ig5-protocol",
-     "ig5-reverse-agent",
-     "ig5-triage"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
-   "repo": "Gaurav-Gosain/tuios",
-   "url": "https://github.com/Gaurav-Gosain/tuios",
-   "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this rep",
-   "kind": "skill",
-   "stacks": [
-    "go"
-   ],
-   "categories": [
-    "memory"
-   ],
-   "skills": [
-    "tuios"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 6990,
-   "weekly_stars": 105.0,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 466,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add Gaurav-Gosain/tuios"
-   ],
-   "score": 33.22,
-   "_info": {
-    "skills": [
-     "tuios"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
     "has_hooks": true,
     "has_mcp": false,
     "has_scripts": true
@@ -10675,11 +10872,11 @@
     "pstack"
    ],
    "commands": [],
-   "stars": 5683,
-   "weekly_stars": 195.0,
+   "stars": 5706,
+   "weekly_stars": 194.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 204,
+   "created_days_ago": 205,
    "license": "MIT",
    "official": false,
    "risk": {
@@ -10692,7 +10889,7 @@
     "/plugin marketplace add michael-denyer/pstack-claude",
     "/plugin install pstack@pstack-claude"
    ],
-   "score": 33.21,
+   "score": 33.23,
    "_info": {
     "skills": [
      "architect",
@@ -10757,47 +10954,6 @@
    }
   },
   {
-   "repo": "NousResearch/hermes-agent-self-evolution",
-   "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
-   "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
-   "kind": "skill",
-   "stacks": [],
-   "categories": [],
-   "skills": [
-    "demo-skill"
-   ],
-   "plugins": [],
-   "commands": [],
-   "stars": 5988,
-   "weekly_stars": 148.6,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 282,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": false,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "npx skills add NousResearch/hermes-agent-self-evolution"
-   ],
-   "score": 33.1,
-   "_info": {
-    "skills": [
-     "demo-skill"
-    ],
-    "plugins": [],
-    "commands": [],
-    "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "KnockOutEZ/wigolo",
    "url": "https://github.com/KnockOutEZ/wigolo",
    "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
@@ -10821,11 +10977,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 5695,
-   "weekly_stars": 160.7,
+   "stars": 5711,
+   "weekly_stars": 160.6,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 248,
+   "created_days_ago": 249,
    "license": "NOASSERTION",
    "official": false,
    "risk": {
@@ -10837,7 +10993,7 @@
    "install": [
     "npx skills add KnockOutEZ/wigolo --skill <wigolo|wigolo-agent|wigolo-cache|wigolo-crawl|wigolo-diff>"
    ],
-   "score": 33.03,
+   "score": 33.04,
    "_info": {
     "skills": [
      "wigolo",
@@ -10861,54 +11017,6 @@
    }
   },
   {
-   "repo": "eugeniughelbur/obsidian-second-brain",
-   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
-   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each",
-   "kind": "plugin",
-   "stacks": [],
-   "categories": [
-    "memory"
-   ],
-   "skills": [
-    "obsidian-second-brain"
-   ],
-   "plugins": [
-    "obsidian-second-brain"
-   ],
-   "commands": [],
-   "stars": 5713,
-   "weekly_stars": 149.8,
-   "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 267,
-   "license": "MIT",
-   "official": false,
-   "risk": {
-    "hooks": true,
-    "scripts": true,
-    "no_license": false,
-    "new_repo": false
-   },
-   "install": [
-    "/plugin marketplace add eugeniughelbur/obsidian-second-brain",
-    "/plugin install obsidian-second-brain@obsidian-second-brain"
-   ],
-   "score": 32.97,
-   "_info": {
-    "skills": [
-     "obsidian-second-brain"
-    ],
-    "plugins": [
-     "obsidian-second-brain"
-    ],
-    "commands": [],
-    "marketplace": "obsidian-second-brain",
-    "has_hooks": true,
-    "has_mcp": true,
-    "has_scripts": true
-   }
-  },
-  {
    "repo": "DIYgod/pinky",
    "url": "https://github.com/DIYgod/pinky",
    "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
@@ -10925,11 +11033,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 3495,
-   "weekly_stars": 611.6,
+   "stars": 3519,
+   "weekly_stars": 600.8,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 40,
+   "created_days_ago": 41,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -10955,47 +11063,109 @@
    }
   },
   {
-   "repo": "lymvista/DeskDive",
-   "url": "https://github.com/lymvista/DeskDive",
-   "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-   "kind": "skill",
-   "stacks": [
-    "rust"
-   ],
+   "repo": "eugeniughelbur/obsidian-second-brain",
+   "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
+   "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each",
+   "kind": "plugin",
+   "stacks": [],
    "categories": [
-    "mcp"
+    "memory"
    ],
    "skills": [
-    "deskdive"
+    "obsidian-second-brain"
    ],
-   "plugins": [],
+   "plugins": [
+    "obsidian-second-brain"
+   ],
    "commands": [],
-   "stars": 1391,
-   "weekly_stars": 9737.0,
+   "stars": 5722,
+   "weekly_stars": 149.5,
    "growth_method": "estimate",
-   "pushed_days_ago": 0,
-   "created_days_ago": 1,
-   "license": "Apache-2.0",
+   "pushed_days_ago": 1,
+   "created_days_ago": 268,
+   "license": "MIT",
    "official": false,
    "risk": {
-    "hooks": false,
+    "hooks": true,
     "scripts": true,
     "no_license": false,
-    "new_repo": true
+    "new_repo": false
    },
    "install": [
-    "npx skills add lymvista/DeskDive"
+    "/plugin marketplace add eugeniughelbur/obsidian-second-brain",
+    "/plugin install obsidian-second-brain@obsidian-second-brain"
    ],
    "score": 32.9,
    "_info": {
     "skills": [
-     "deskdive"
+     "obsidian-second-brain"
+    ],
+    "plugins": [
+     "obsidian-second-brain"
+    ],
+    "commands": [],
+    "marketplace": "obsidian-second-brain",
+    "has_hooks": true,
+    "has_mcp": true,
+    "has_scripts": true
+   }
+  },
+  {
+   "repo": "dramaclaw/dramaclaw",
+   "url": "https://github.com/dramaclaw/dramaclaw",
+   "description": "A general-purpose AIGC video engine: script to finished film in one pipeline — dramas, ads, product videos, otome games, and more. | 通用 AIGC 视频引擎 —— 从剧本到成片一条流水线，漫剧、广告、电商、乙游皆可",
+   "kind": "skill",
+   "stacks": [
+    "python",
+    "fastapi",
+    "react"
+   ],
+   "categories": [
+    "workflow"
+   ],
+   "skills": [
+    "dramaclaw",
+    "dramaclaw-workflows",
+    "freezone",
+    "interactive-story",
+    "sketch-correction-worker",
+    "sketch-storyboard-director",
+    "workflows"
+   ],
+   "plugins": [],
+   "commands": [],
+   "stars": 5587,
+   "weekly_stars": 147.0,
+   "growth_method": "estimate",
+   "pushed_days_ago": 0,
+   "created_days_ago": 266,
+   "license": "NOASSERTION",
+   "official": false,
+   "risk": {
+    "hooks": true,
+    "scripts": true,
+    "no_license": false,
+    "new_repo": false
+   },
+   "install": [
+    "npx skills add dramaclaw/dramaclaw --skill <dramaclaw|dramaclaw-workflows|freezone|interactive-story|sketch-correction-worker>"
+   ],
+   "score": 32.88,
+   "_info": {
+    "skills": [
+     "dramaclaw",
+     "dramaclaw-workflows",
+     "freezone",
+     "interactive-story",
+     "sketch-correction-worker",
+     "sketch-storyboard-director",
+     "workflows"
     ],
     "plugins": [],
     "commands": [],
     "marketplace": null,
-    "has_hooks": false,
-    "has_mcp": false,
+    "has_hooks": true,
+    "has_mcp": true,
     "has_scripts": true
    }
   },
@@ -11023,11 +11193,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 5027,
-   "weekly_stars": 199.9,
+   "stars": 5036,
+   "weekly_stars": 199.2,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 176,
+   "created_days_ago": 177,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
@@ -11090,11 +11260,11 @@
    ],
    "plugins": [],
    "commands": [],
-   "stars": 5575,
-   "weekly_stars": 139.4,
+   "stars": 5576,
+   "weekly_stars": 138.9,
    "growth_method": "estimate",
    "pushed_days_ago": 0,
-   "created_days_ago": 280,
+   "created_days_ago": 281,
    "license": "Apache-2.0",
    "official": false,
    "risk": {
